@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T18:31:03+00:00",
+  "updated_utc": "2026-12-24T23:22:35+00:00",
   "games": [
     {
       "id": "401909097",
@@ -65,7 +65,10 @@
           "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap"
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 6.91,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$6.91/$10"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -77,7 +80,10 @@
           "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap"
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 6.32,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$6.32/$10"
         },
         {
           "name": "Cold 3-Game Home Streak -> Fade Home",
@@ -89,7 +95,10 @@
           "note": "Home lost 2+ of last 3 AND away team is winning (10g WR >50%). Bet the team riding momentum.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 4.68,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$4.68/$10"
         }
       ],
       "top_signal": {
@@ -102,36 +111,39 @@
         "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
         "realistic_edge": false,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "handicap"
+        "bet_recommendation": "handicap",
+        "ml_ev_per_10": 6.91,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$6.91/$10"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782249922,
-        "o1": "Atlanta Hawks (cyber)",
+        "event_id": 782294535,
+        "o1": "Toronto Raptors (cyber)",
         "o2": "New York Knicks (cyber)",
         "swapped": true,
         "league": "NBA 2K27. Cyber League",
         "moneyline": {
-          "home": null,
-          "away": null,
-          "found": false
+          "home": 1.5,
+          "away": 2.375,
+          "found": true
         },
         "spread": {
-          "line": 13.5,
-          "home_odd": 2.86,
-          "away_odd": 1.355,
+          "line": -4.5,
+          "home_odd": 1.52,
+          "away_odd": 2.33,
           "found": true
         },
         "total": {
-          "line": 244.5,
+          "line": 192.5,
           "over": 1.95,
-          "under": 1.856,
+          "under": 1.855,
           "found": true
         },
         "ht_total": {
-          "line": 130.5,
-          "over": 1.78,
-          "under": 2.035,
+          "line": 93.5,
+          "over": 1.84,
+          "under": 1.965,
           "found": true
         }
       },
@@ -201,10 +213,7 @@
           "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": -1.53,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Home Form Edge +5pts -> Bet Home",
@@ -216,10 +225,7 @@
           "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": -1.77,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "20g Hot Home + WR Edge -> Home",
@@ -231,10 +237,7 @@
           "note": "Home WR in last 20 games >65% AND 10g WR edge >10%. Established hot team.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": -1.81,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -246,10 +249,7 @@
           "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": -2.07,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Home Consistency Edge -> Home",
@@ -261,10 +261,7 @@
           "note": "Home 10g diff >+5 AND 5g diff >+5. Sustained dominance, not a fluke. Strong ATS signal.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": -2.22,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Form Gap >8pts -> Bet In-Form Team",
@@ -276,10 +273,7 @@
           "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": -2.38,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -291,10 +285,7 @@
           "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": -2.65,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "Elite vs Elite -> Home (HCA)",
@@ -306,10 +297,7 @@
           "note": "Both teams >60% 10g WR. Home court advantage dominates. Reliable when two top-tier teams meet.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": -3.56,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
+          "bet_recommendation": "moneyline"
         }
       ],
       "top_signal": {
@@ -322,39 +310,36 @@
         "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": -1.53,
-        "best_bet_type": "skip",
-        "best_bet_reason": "Team Wins -EV; skip"
+        "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782256242,
-        "o1": "Miami Heat (cyber)",
-        "o2": "Cleveland Cavaliers (cyber)",
+        "event_id": 782289205,
+        "o1": "Philadelphia 76ers (cyber)",
+        "o2": "Boston Celtics (cyber)",
         "swapped": true,
         "league": "NBA 2K27. Cyber League",
         "moneyline": {
-          "home": 1.07,
-          "away": 5.64,
-          "found": true
+          "home": null,
+          "away": null,
+          "found": false
         },
         "spread": {
-          "line": -6.5,
-          "home_odd": 1.32,
-          "away_odd": 3.048,
+          "line": 7.5,
+          "home_odd": 2.865,
+          "away_odd": 1.355,
           "found": true
         },
         "total": {
-          "line": 216.5,
-          "over": 1.856,
-          "under": 1.95,
+          "line": 211.5,
+          "over": 1.784,
+          "under": 2.03,
           "found": true
         },
         "ht_total": {
-          "line": 101.5,
-          "over": 1.84,
-          "under": 1.965,
+          "line": 110.5,
+          "over": 1.864,
+          "under": 1.936,
           "found": true
         }
       },
@@ -424,10 +409,7 @@
           "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 10.91,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$10.91/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "5-Game Hot Home vs Cold Away",
@@ -439,10 +421,7 @@
           "note": "Home WR in last 5 >70%; away WR in last 5 <35%.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 10.72,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$10.72/$10"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "20g Hot Home + WR Edge -> Home",
@@ -454,10 +433,7 @@
           "note": "Home WR in last 20 games >65% AND 10g WR edge >10%. Established hot team.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 10.2,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$10.20/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -469,10 +445,7 @@
           "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 9.56,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$9.56/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Form Gap >8pts -> Bet In-Form Team",
@@ -484,10 +457,7 @@
           "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 8.8,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$8.80/$10"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -499,10 +469,7 @@
           "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 8.14,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$8.14/$10"
+          "bet_recommendation": "handicap"
         }
       ],
       "top_signal": {
@@ -515,39 +482,36 @@
         "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 10.91,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$10.91/$10"
+        "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782256235,
-        "o1": "Golden State Warriors (cyber)",
-        "o2": "Los Angeles Clippers (cyber)",
+        "event_id": 782289205,
+        "o1": "Philadelphia 76ers (cyber)",
+        "o2": "Boston Celtics (cyber)",
         "swapped": true,
-        "league": "NBA 2K26. Cyber League",
+        "league": "NBA 2K27. Cyber League",
         "moneyline": {
-          "home": 2.64,
-          "away": 1.415,
-          "found": true
+          "home": null,
+          "away": null,
+          "found": false
         },
         "spread": {
-          "line": 4.5,
-          "home_odd": 2.29,
-          "away_odd": 1.565,
+          "line": 7.5,
+          "home_odd": 2.865,
+          "away_odd": 1.355,
           "found": true
         },
         "total": {
-          "line": 240.5,
-          "over": 1.92,
-          "under": 1.88,
+          "line": 211.5,
+          "over": 1.784,
+          "under": 2.03,
           "found": true
         },
         "ht_total": {
-          "line": 125.5,
-          "over": 1.905,
-          "under": 1.895,
+          "line": 110.5,
+          "over": 1.864,
+          "under": 1.936,
           "found": true
         }
       },
@@ -610,8 +574,8 @@
       "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782243290,
-        "o1": "Detroit Pistons (cyber)",
+        "event_id": 782289198,
+        "o1": "Cleveland Cavaliers (cyber)",
         "o2": "Minnesota Timberwolves (cyber)",
         "swapped": true,
         "league": "NBA 2K26. Cyber League",
@@ -621,22 +585,22 @@
           "found": false
         },
         "spread": {
-          "line": null,
-          "home_odd": null,
-          "away_odd": null,
-          "found": false
+          "line": -37.5,
+          "home_odd": 1.26,
+          "away_odd": 3.42,
+          "found": true
         },
         "total": {
-          "line": null,
-          "over": null,
-          "under": null,
-          "found": false
+          "line": 210.5,
+          "over": 1.92,
+          "under": 1.88,
+          "found": true
         },
         "ht_total": {
-          "line": null,
-          "over": null,
-          "under": null,
-          "found": false
+          "line": 85.5,
+          "over": 2.055,
+          "under": 1.7,
+          "found": true
         }
       },
       "card_color": "grey"
@@ -697,35 +661,11 @@
       "signals": [],
       "top_signal": null,
       "odds_22bet": {
-        "found": true,
-        "event_id": 782256235,
-        "o1": "Golden State Warriors (cyber)",
-        "o2": "Los Angeles Clippers (cyber)",
-        "swapped": false,
-        "league": "NBA 2K26. Cyber League",
-        "moneyline": {
-          "home": 1.415,
-          "away": 2.64,
-          "found": true
-        },
-        "spread": {
-          "line": -4.5,
-          "home_odd": 1.565,
-          "away_odd": 2.29,
-          "found": true
-        },
-        "total": {
-          "line": 240.5,
-          "over": 1.92,
-          "under": 1.88,
-          "found": true
-        },
-        "ht_total": {
-          "line": 125.5,
-          "over": 1.905,
-          "under": 1.895,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "grey"
     },
@@ -849,35 +789,11 @@
       "signals": [],
       "top_signal": null,
       "odds_22bet": {
-        "found": true,
-        "event_id": 782249922,
-        "o1": "Atlanta Hawks (cyber)",
-        "o2": "New York Knicks (cyber)",
-        "swapped": false,
-        "league": "NBA 2K27. Cyber League",
-        "moneyline": {
-          "home": null,
-          "away": null,
-          "found": false
-        },
-        "spread": {
-          "line": -13.5,
-          "home_odd": 1.355,
-          "away_odd": 2.86,
-          "found": true
-        },
-        "total": {
-          "line": 244.5,
-          "over": 1.95,
-          "under": 1.856,
-          "found": true
-        },
-        "ht_total": {
-          "line": 130.5,
-          "over": 1.78,
-          "under": 2.035,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "grey"
     },
@@ -1205,7 +1121,10 @@
           "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 1.88,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$1.88/$10"
         },
         {
           "name": "Home Form Edge +5pts -> Bet Home",
@@ -1217,7 +1136,10 @@
           "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap"
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 1.54,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$1.54/$10"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -1229,7 +1151,10 @@
           "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 1.11,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$1.11/$10"
         },
         {
           "name": "Form Gap >8pts -> Bet In-Form Team",
@@ -1241,7 +1166,10 @@
           "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap"
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 0.68,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$0.68/$10"
         }
       ],
       "top_signal": {
@@ -1254,14 +1182,41 @@
         "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline"
+        "bet_recommendation": "moneyline",
+        "ml_ev_per_10": 1.88,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$1.88/$10"
       },
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782294535,
+        "o1": "Toronto Raptors (cyber)",
+        "o2": "New York Knicks (cyber)",
+        "swapped": true,
+        "league": "NBA 2K27. Cyber League",
+        "moneyline": {
+          "home": 1.5,
+          "away": 2.375,
+          "found": true
+        },
+        "spread": {
+          "line": -4.5,
+          "home_odd": 1.52,
+          "away_odd": 2.33,
+          "found": true
+        },
+        "total": {
+          "line": 192.5,
+          "over": 1.95,
+          "under": 1.855,
+          "found": true
+        },
+        "ht_total": {
+          "line": 93.5,
+          "over": 1.84,
+          "under": 1.965,
+          "found": true
+        }
       },
       "card_color": "green"
     },
@@ -1717,35 +1672,11 @@
         "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782249915,
-        "o1": "Houston Rockets (cyber)",
-        "o2": "Oklahoma City Thunder (cyber)",
-        "swapped": false,
-        "league": "NBA 2K26. Cyber League",
-        "moneyline": {
-          "home": null,
-          "away": null,
-          "found": false
-        },
-        "spread": {
-          "line": 27.5,
-          "home_odd": 2.95,
-          "away_odd": 1.336,
-          "found": true
-        },
-        "total": {
-          "line": 207.5,
-          "over": 1.832,
-          "under": 1.97,
-          "found": true
-        },
-        "ht_total": {
-          "line": 88.5,
-          "over": 2.0,
-          "under": 1.74,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "green"
     },
@@ -1806,32 +1737,32 @@
       "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782256242,
-        "o1": "Miami Heat (cyber)",
-        "o2": "Cleveland Cavaliers (cyber)",
-        "swapped": true,
-        "league": "NBA 2K27. Cyber League",
+        "event_id": 782289198,
+        "o1": "Cleveland Cavaliers (cyber)",
+        "o2": "Minnesota Timberwolves (cyber)",
+        "swapped": false,
+        "league": "NBA 2K26. Cyber League",
         "moneyline": {
-          "home": 1.07,
-          "away": 5.64,
-          "found": true
+          "home": null,
+          "away": null,
+          "found": false
         },
         "spread": {
-          "line": -6.5,
-          "home_odd": 1.32,
-          "away_odd": 3.048,
+          "line": 37.5,
+          "home_odd": 3.42,
+          "away_odd": 1.26,
           "found": true
         },
         "total": {
-          "line": 216.5,
-          "over": 1.856,
-          "under": 1.95,
+          "line": 210.5,
+          "over": 1.92,
+          "under": 1.88,
           "found": true
         },
         "ht_total": {
-          "line": 101.5,
-          "over": 1.84,
-          "under": 1.965,
+          "line": 85.5,
+          "over": 2.055,
+          "under": 1.7,
           "found": true
         }
       },
@@ -1894,32 +1825,32 @@
       "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782256242,
+        "event_id": 782294528,
         "o1": "Miami Heat (cyber)",
-        "o2": "Cleveland Cavaliers (cyber)",
+        "o2": "Los Angeles Clippers (cyber)",
         "swapped": false,
-        "league": "NBA 2K27. Cyber League",
+        "league": "NBA 2K26. Cyber League",
         "moneyline": {
-          "home": 5.64,
-          "away": 1.07,
+          "home": 5.54,
+          "away": 1.075,
           "found": true
         },
         "spread": {
-          "line": 6.5,
-          "home_odd": 3.048,
-          "away_odd": 1.32,
+          "line": 8.5,
+          "home_odd": 2.925,
+          "away_odd": 1.344,
           "found": true
         },
         "total": {
-          "line": 216.5,
-          "over": 1.856,
-          "under": 1.95,
+          "line": 209.5,
+          "over": 1.896,
+          "under": 1.904,
           "found": true
         },
         "ht_total": {
-          "line": 101.5,
-          "over": 1.84,
-          "under": 1.965,
+          "line": 97.5,
+          "over": 1.91,
+          "under": 1.89,
           "found": true
         }
       },
@@ -1989,7 +1920,10 @@
           "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap"
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 6.32,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$6.32/$10"
         },
         {
           "name": "Cold 3-Game Home Streak -> Fade Home",
@@ -2001,7 +1935,10 @@
           "note": "Home lost 2+ of last 3 AND away team is winning (10g WR >50%). Bet the team riding momentum.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 4.68,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$4.68/$10"
         },
         {
           "name": "Mild Form Diff Gap 5-8 -> Better",
@@ -2013,7 +1950,10 @@
           "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 4.51,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$4.51/$10"
         }
       ],
       "top_signal": {
@@ -2026,36 +1966,39 @@
         "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
         "realistic_edge": false,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "handicap"
+        "bet_recommendation": "handicap",
+        "ml_ev_per_10": 6.32,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$6.32/$10"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782249922,
-        "o1": "Atlanta Hawks (cyber)",
+        "event_id": 782294535,
+        "o1": "Toronto Raptors (cyber)",
         "o2": "New York Knicks (cyber)",
         "swapped": true,
         "league": "NBA 2K27. Cyber League",
         "moneyline": {
-          "home": null,
-          "away": null,
-          "found": false
+          "home": 1.5,
+          "away": 2.375,
+          "found": true
         },
         "spread": {
-          "line": 13.5,
-          "home_odd": 2.86,
-          "away_odd": 1.355,
+          "line": -4.5,
+          "home_odd": 1.52,
+          "away_odd": 2.33,
           "found": true
         },
         "total": {
-          "line": 244.5,
+          "line": 192.5,
           "over": 1.95,
-          "under": 1.856,
+          "under": 1.855,
           "found": true
         },
         "ht_total": {
-          "line": 130.5,
-          "over": 1.78,
-          "under": 2.035,
+          "line": 93.5,
+          "over": 1.84,
+          "under": 1.965,
           "found": true
         }
       },
@@ -2341,35 +2284,11 @@
       "signals": [],
       "top_signal": null,
       "odds_22bet": {
-        "found": true,
-        "event_id": 782243290,
-        "o1": "Detroit Pistons (cyber)",
-        "o2": "Minnesota Timberwolves (cyber)",
-        "swapped": false,
-        "league": "NBA 2K26. Cyber League",
-        "moneyline": {
-          "home": null,
-          "away": null,
-          "found": false
-        },
-        "spread": {
-          "line": null,
-          "home_odd": null,
-          "away_odd": null,
-          "found": false
-        },
-        "total": {
-          "line": null,
-          "over": null,
-          "under": null,
-          "found": false
-        },
-        "ht_total": {
-          "line": null,
-          "over": null,
-          "under": null,
-          "found": false
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "grey"
     },
@@ -2525,35 +2444,11 @@
         "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782249922,
-        "o1": "Atlanta Hawks (cyber)",
-        "o2": "New York Knicks (cyber)",
-        "swapped": true,
-        "league": "NBA 2K27. Cyber League",
-        "moneyline": {
-          "home": null,
-          "away": null,
-          "found": false
-        },
-        "spread": {
-          "line": 13.5,
-          "home_odd": 2.86,
-          "away_odd": 1.355,
-          "found": true
-        },
-        "total": {
-          "line": 244.5,
-          "over": 1.95,
-          "under": 1.856,
-          "found": true
-        },
-        "ht_total": {
-          "line": 130.5,
-          "over": 1.78,
-          "under": 2.035,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "green"
     },
@@ -2702,32 +2597,32 @@
       "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782256235,
-        "o1": "Golden State Warriors (cyber)",
-        "o2": "Los Angeles Clippers (cyber)",
+        "event_id": 782289198,
+        "o1": "Cleveland Cavaliers (cyber)",
+        "o2": "Minnesota Timberwolves (cyber)",
         "swapped": false,
         "league": "NBA 2K26. Cyber League",
         "moneyline": {
-          "home": 1.415,
-          "away": 2.64,
-          "found": true
+          "home": null,
+          "away": null,
+          "found": false
         },
         "spread": {
-          "line": -4.5,
-          "home_odd": 1.565,
-          "away_odd": 2.29,
+          "line": 37.5,
+          "home_odd": 3.42,
+          "away_odd": 1.26,
           "found": true
         },
         "total": {
-          "line": 240.5,
+          "line": 210.5,
           "over": 1.92,
           "under": 1.88,
           "found": true
         },
         "ht_total": {
-          "line": 125.5,
-          "over": 1.905,
-          "under": 1.895,
+          "line": 85.5,
+          "over": 2.055,
+          "under": 1.7,
           "found": true
         }
       },
@@ -2813,11 +2708,35 @@
         "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782289205,
+        "o1": "Philadelphia 76ers (cyber)",
+        "o2": "Boston Celtics (cyber)",
+        "swapped": true,
+        "league": "NBA 2K27. Cyber League",
+        "moneyline": {
+          "home": null,
+          "away": null,
+          "found": false
+        },
+        "spread": {
+          "line": 7.5,
+          "home_odd": 2.865,
+          "away_odd": 1.355,
+          "found": true
+        },
+        "total": {
+          "line": 211.5,
+          "over": 1.784,
+          "under": 2.03,
+          "found": true
+        },
+        "ht_total": {
+          "line": 110.5,
+          "over": 1.864,
+          "under": 1.936,
+          "found": true
+        }
       },
       "card_color": "grey"
     },
@@ -2877,11 +2796,35 @@
       "signals": [],
       "top_signal": null,
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782294528,
+        "o1": "Miami Heat (cyber)",
+        "o2": "Los Angeles Clippers (cyber)",
+        "swapped": true,
+        "league": "NBA 2K26. Cyber League",
+        "moneyline": {
+          "home": 1.075,
+          "away": 5.54,
+          "found": true
+        },
+        "spread": {
+          "line": -8.5,
+          "home_odd": 1.344,
+          "away_odd": 2.925,
+          "found": true
+        },
+        "total": {
+          "line": 209.5,
+          "over": 1.896,
+          "under": 1.904,
+          "found": true
+        },
+        "ht_total": {
+          "line": 97.5,
+          "over": 1.91,
+          "under": 1.89,
+          "found": true
+        }
       },
       "card_color": "grey"
     },
@@ -5298,7 +5241,8 @@
           "league_data_status": "verified",
           "league_ats_wr": 49.2,
           "league_ats_safe": false,
-          "bet_recommendation": "moneyline_only"
+          "bet_recommendation": "moneyline_only",
+          "hcap_ev_per_10": -3.75
         },
         {
           "name": "Dominant Away vs Losing Home",
@@ -5315,7 +5259,8 @@
           "league_data_status": "verified",
           "league_ats_wr": 31.4,
           "league_ats_safe": false,
-          "bet_recommendation": "moneyline_only"
+          "bet_recommendation": "moneyline_only",
+          "hcap_ev_per_10": -6.01
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -5332,7 +5277,8 @@
           "league_data_status": "verified",
           "league_ats_wr": 50.5,
           "league_ats_safe": false,
-          "bet_recommendation": "moneyline_only"
+          "bet_recommendation": "moneyline_only",
+          "hcap_ev_per_10": -3.59
         },
         {
           "name": "Away +30% WR Edge + Rested",
@@ -5410,14 +5356,39 @@
         "league_data_status": "verified",
         "league_ats_wr": 49.2,
         "league_ats_safe": false,
-        "bet_recommendation": "moneyline_only"
+        "bet_recommendation": "moneyline_only",
+        "hcap_ev_per_10": -3.75
       },
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782291380,
+        "o1": "Dubai (cyber)",
+        "o2": "Olympiacos SFP Pireus (cyber)",
+        "swapped": false,
+        "league": "NBA 2K26. Cyber Euro League",
+        "moneyline": {
+          "home": null,
+          "away": null,
+          "found": false
+        },
+        "spread": {
+          "line": 6.5,
+          "home_odd": 3.325,
+          "away_odd": 1.27,
+          "found": true
+        },
+        "total": {
+          "line": 129.5,
+          "over": 1.975,
+          "under": 1.83,
+          "found": true
+        },
+        "ht_total": {
+          "line": 60.5,
+          "over": 2.0,
+          "under": 1.74,
+          "found": true
+        }
       },
       "card_color": "green"
     },
@@ -5826,35 +5797,11 @@
       "signals": [],
       "top_signal": null,
       "odds_22bet": {
-        "found": true,
-        "event_id": 782253679,
-        "o1": "Virtus Bologna (cyber)",
-        "o2": "Zalgiris (cyber)",
-        "swapped": false,
-        "league": "NBA 2K26. Cyber Euro League",
-        "moneyline": {
-          "home": 4.59,
-          "away": 1.12,
-          "found": true
-        },
-        "spread": {
-          "line": 5.5,
-          "home_odd": 3.12,
-          "away_odd": 1.304,
-          "found": true
-        },
-        "total": {
-          "line": 136.5,
-          "over": 1.825,
-          "under": 1.98,
-          "found": true
-        },
-        "ht_total": {
-          "line": 62.5,
-          "over": 1.89,
-          "under": 1.91,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "grey"
     },
@@ -5971,7 +5918,7 @@
   "meta": {
     "total_games": 51,
     "total_signals": 127,
-    "bet22_events": 32,
+    "bet22_events": 18,
     "season": "2026-27 Regular Season"
   }
 }
