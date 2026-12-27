@@ -1,267 +1,74 @@
 {
-  "updated_utc": "2026-12-26T21:39:10+00:00",
+  "updated_utc": "2026-12-27T01:17:09+00:00",
   "games": [
     {
-      "id": "401910189",
-      "name": "Indiana Pacers at Utah Jazz",
-      "date_utc": "2026-12-26T22:00Z",
+      "id": "782397014",
+      "name": "La Bruixa Dor Manresa at FIATC Joventut Badalona",
+      "date_utc": "2026-12-27T11:00:00Z",
       "state": "pre",
       "status_name": "STATUS_SCHEDULED",
       "clock": "0.0",
       "period": 0,
-      "league": "NBA",
+      "league": "Spain \u2014 Liga ACB",
       "home": {
-        "id": "26",
-        "name": "Utah Jazz",
-        "abbr": "UTAH",
+        "id": "Asisa Joventut",
+        "name": "FIATC Joventut Badalona",
+        "abbr": "FJB",
         "score": 0,
-        "wins": 8,
-        "losses": 23,
-        "season_pct": 0.25806451612903225,
-        "rest": 2,
-        "last_game": "2026-12-24",
+        "wins": 0,
+        "losses": 5,
+        "season_pct": 0.0,
+        "rest": 199,
+        "last_game": "2026-06-11",
         "r10_win_rate": 0.4,
-        "r10_diff": -3.6,
-        "r5_win_rate": 0.2,
-        "r5_diff": -9.0,
-        "r3_win_rate": 0.333,
-        "r20_win_rate": 0.35,
-        "r20_diff": -3.1,
-        "games_last_5d": 1,
-        "games_last_7d": 3,
-        "games_used": 10,
-        "date_utc": "2026-12-26T22:00Z"
-      },
-      "away": {
-        "id": "11",
-        "name": "Indiana Pacers",
-        "abbr": "IND",
-        "score": 0,
-        "wins": 13,
-        "losses": 17,
-        "season_pct": 0.43333333333333335,
-        "rest": 2,
-        "last_game": "2026-12-24",
-        "r10_win_rate": 0.7,
-        "r10_diff": 11.7,
-        "r5_win_rate": 0.6,
-        "r5_diff": 10.2,
-        "r3_win_rate": 0.667,
-        "r20_win_rate": 0.5,
-        "r20_diff": 3.55,
-        "games_last_5d": 3,
-        "games_last_7d": 3,
-        "games_used": 10,
-        "date_utc": "2026-12-26T22:00Z"
-      },
-      "signals": [
-        {
-          "name": "Form Gap >8pts -> Bet In-Form Team",
-          "win_rate": 71.2,
-          "roi_pct": 36.0,
-          "bets_yr": 437,
-          "confidence": "high",
-          "bet": "away",
-          "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
-          "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.25,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.25/$10"
-        },
-        {
-          "name": "Dominant Away vs Losing Home",
-          "win_rate": 70.7,
-          "roi_pct": 35.0,
-          "bets_yr": 60,
-          "confidence": "high",
-          "bet": "away",
-          "note": "Away team +7pt avg diff; home team negative form (<-2).",
-          "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.16,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.16/$10"
-        },
-        {
-          "name": "Win-Rate Gap >25% -> Bet Favourite",
-          "win_rate": 68.7,
-          "roi_pct": 31.2,
-          "bets_yr": 479,
-          "confidence": "medium",
-          "bet": "away",
-          "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
-          "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 1.82,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$1.82/$10"
-        },
-        {
-          "name": "Elite Away Rested vs Weak Home",
-          "win_rate": 63.3,
-          "roi_pct": 20.9,
-          "bets_yr": 56,
-          "confidence": "medium",
-          "bet": "away",
-          "note": "Away WR >62%, home WR <45%, away rested 2+ days. Away team may still be underdog \u2014 check the line.",
-          "realistic_edge": true,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 0.89,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$0.89/$10"
-        }
-      ],
-      "top_signal": {
-        "name": "Form Gap >8pts -> Bet In-Form Team",
-        "win_rate": 71.2,
-        "roi_pct": 36.0,
-        "bets_yr": 437,
-        "confidence": "high",
-        "bet": "away",
-        "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
-        "realistic_edge": false,
-        "league_data_status": "no_mapping",
-        "bet_recommendation": "handicap",
-        "ml_ev_per_10": 2.25,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$2.25/$10"
-      },
-      "odds_22bet": {
-        "found": true,
-        "event_id": 782538305,
-        "o1": "Utah Jazz",
-        "o2": "Indiana Pacers",
-        "swapped": false,
-        "league": "NBA",
-        "moneyline": {
-          "home": 2.198,
-          "away": 1.72,
-          "found": true
-        },
-        "spread": {
-          "line": 1.5,
-          "home_odd": 2.044,
-          "away_odd": 1.807,
-          "found": true
-        },
-        "total": {
-          "line": 232.0,
-          "over": 1.926,
-          "under": 1.926,
-          "found": true
-        },
-        "ht_total": {
-          "line": 115.5,
-          "over": 1.86,
-          "under": 1.86,
-          "found": true
-        }
-      },
-      "card_color": "green"
-    },
-    {
-      "id": "401910190",
-      "name": "New Orleans Pelicans at Brooklyn Nets",
-      "date_utc": "2026-12-26T23:00Z",
-      "state": "pre",
-      "status_name": "STATUS_SCHEDULED",
-      "clock": "0.0",
-      "period": 0,
-      "league": "NBA",
-      "home": {
-        "id": "17",
-        "name": "Brooklyn Nets",
-        "abbr": "BKN",
-        "score": 0,
-        "wins": 11,
-        "losses": 19,
-        "season_pct": 0.36666666666666664,
-        "rest": 2,
-        "last_game": "2026-12-24",
-        "r10_win_rate": 0.6,
-        "r10_diff": 3.8,
-        "r5_win_rate": 0.4,
-        "r5_diff": 1.2,
-        "r3_win_rate": 0.667,
-        "r20_win_rate": 0.45,
-        "r20_diff": -2.0,
-        "games_last_5d": 2,
-        "games_last_7d": 4,
-        "games_used": 10,
-        "date_utc": "2026-12-26T23:00Z"
-      },
-      "away": {
-        "id": "3",
-        "name": "New Orleans Pelicans",
-        "abbr": "NO",
-        "score": 0,
-        "wins": 8,
-        "losses": 24,
-        "season_pct": 0.25,
-        "rest": 2,
-        "last_game": "2026-12-24",
-        "r10_win_rate": 0.1,
-        "r10_diff": -5.5,
+        "r10_diff": -3.8,
         "r5_win_rate": 0.0,
-        "r5_diff": -9.4,
+        "r5_diff": -9.6,
         "r3_win_rate": 0.0,
-        "r20_win_rate": 0.2,
-        "r20_diff": -5.65,
-        "games_last_5d": 3,
-        "games_last_7d": 4,
+        "r20_win_rate": 0.55,
+        "r20_diff": 0.8,
+        "games_last_5d": 0,
+        "games_last_7d": 0,
         "games_used": 10,
-        "date_utc": "2026-12-26T23:00Z"
+        "date_utc": "2026-12-27T11:00:00Z"
+      },
+      "away": {
+        "id": "Baxi Manresa",
+        "name": "La Bruixa Dor Manresa",
+        "abbr": "LBDM",
+        "score": 0,
+        "wins": 1,
+        "losses": 4,
+        "season_pct": 0.2,
+        "rest": 196,
+        "last_game": "2026-06-14",
+        "r10_win_rate": 0.2,
+        "r10_diff": -15.4,
+        "r5_win_rate": 0.2,
+        "r5_diff": -15.6,
+        "r3_win_rate": 0.0,
+        "r20_win_rate": 0.4,
+        "r20_diff": -7.35,
+        "games_last_5d": 0,
+        "games_last_7d": 0,
+        "games_used": 10,
+        "date_utc": "2026-12-27T11:00:00Z"
       },
       "signals": [
         {
-          "name": "Mid-Season Form + Season Lead -> Home",
-          "win_rate": 79.2,
-          "roi_pct": 51.2,
-          "bets_yr": 182,
-          "confidence": "very_high",
-          "bet": "home",
-          "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
-          "realistic_edge": true,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 4.03,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$4.03/$10"
-        },
-        {
-          "name": "Home Form Edge +5pts -> Bet Home",
-          "win_rate": 76.9,
-          "roi_pct": 46.8,
-          "bets_yr": 221,
+          "name": "Triple-Edge Home (Rest+WR+Diff)",
+          "win_rate": 75.8,
+          "roi_pct": 44.7,
+          "bets_yr": 108,
           "confidence": "high",
           "bet": "home",
-          "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
-          "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 3.63,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$3.63/$10"
-        },
-        {
-          "name": "Mild Form Edge -> Home",
-          "win_rate": 74.1,
-          "roi_pct": 41.5,
-          "bets_yr": 329,
-          "confidence": "high",
-          "bet": "home",
-          "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
+          "note": "Home leads on rest, 10-game win rate AND point diff. Strong ATS signal even when priced as -200 favourite.",
           "realistic_edge": true,
-          "league_data_status": "no_mapping",
+          "league_data_status": "not_backtested_for_league",
           "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 3.13,
+          "ml_ev_per_10": 0.07,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$3.13/$10"
+          "best_bet_reason": "Team Wins EV +$0.07/$10"
         },
         {
           "name": "Form Gap >8pts -> Bet In-Form Team",
@@ -272,70 +79,61 @@
           "bet": "home",
           "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
           "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.62,
+          "league_win_rate": 75.31,
+          "league_roi_pct": 43.78,
+          "league_bets": 563,
+          "league_data_status": "verified",
+          "league_ats_wr": 56.1,
+          "league_ats_safe": true,
+          "bet_recommendation": "handicap_or_moneyline",
+          "ml_ev_per_10": 0.0,
+          "hcap_ev_per_10": -0.02,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.62/$10"
-        },
-        {
-          "name": "Win-Rate Gap >25% -> Bet Favourite",
-          "win_rate": 68.7,
-          "roi_pct": 31.2,
-          "bets_yr": 479,
-          "confidence": "medium",
-          "bet": "home",
-          "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
-          "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.17,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.17/$10"
+          "best_bet_reason": "Team Wins EV +$0.00/$10 is higher AND simpler"
         }
       ],
       "top_signal": {
-        "name": "Mid-Season Form + Season Lead -> Home",
-        "win_rate": 79.2,
-        "roi_pct": 51.2,
-        "bets_yr": 182,
-        "confidence": "very_high",
+        "name": "Triple-Edge Home (Rest+WR+Diff)",
+        "win_rate": 75.8,
+        "roi_pct": 44.7,
+        "bets_yr": 108,
+        "confidence": "high",
         "bet": "home",
-        "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
+        "note": "Home leads on rest, 10-game win rate AND point diff. Strong ATS signal even when priced as -200 favourite.",
         "realistic_edge": true,
-        "league_data_status": "no_mapping",
+        "league_data_status": "not_backtested_for_league",
         "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 4.03,
+        "ml_ev_per_10": 0.07,
         "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$4.03/$10"
+        "best_bet_reason": "Team Wins EV +$0.07/$10"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782538625,
-        "o1": "Brooklyn Nets",
-        "o2": "New Orleans Pelicans",
+        "event_id": 782397014,
+        "o1": "FIATC Joventut Badalona",
+        "o2": "La Bruixa Dor Manresa",
         "swapped": false,
-        "league": "NBA",
+        "league": "Spain. Liga ACB",
         "moneyline": {
-          "home": 1.772,
-          "away": 2.118,
+          "home": 1.328,
+          "away": 3.465,
           "found": true
         },
         "spread": {
-          "line": -1.5,
-          "home_odd": 1.88,
-          "away_odd": 1.983,
+          "line": -6.5,
+          "home_odd": 1.779,
+          "away_odd": 2.057,
           "found": true
         },
         "total": {
-          "line": 222.0,
-          "over": 1.916,
-          "under": 1.936,
+          "line": 181.0,
+          "over": 1.911,
+          "under": 1.921,
           "found": true
         },
         "ht_total": {
-          "line": 112.5,
-          "over": 1.87,
+          "line": 94.5,
+          "over": 1.89,
           "under": 1.85,
           "found": true
         }
@@ -343,355 +141,147 @@
       "card_color": "green"
     },
     {
-      "id": "401910191",
-      "name": "Toronto Raptors at Orlando Magic",
-      "date_utc": "2026-12-27T00:00Z",
+      "id": "782397007",
+      "name": "Rio Breogan at Saski Baskonia",
+      "date_utc": "2026-12-27T11:00:00Z",
       "state": "pre",
       "status_name": "STATUS_SCHEDULED",
       "clock": "0.0",
       "period": 0,
-      "league": "NBA",
+      "league": "Spain \u2014 Liga ACB",
       "home": {
-        "id": "19",
-        "name": "Orlando Magic",
-        "abbr": "ORL",
+        "id": "Baskonia",
+        "name": "Saski Baskonia",
+        "abbr": "SB",
         "score": 0,
-        "wins": 15,
-        "losses": 14,
-        "season_pct": 0.5172413793103449,
-        "rest": 3,
-        "last_game": "2026-12-24",
-        "r10_win_rate": 0.6,
-        "r10_diff": 6.2,
-        "r5_win_rate": 0.4,
-        "r5_diff": -0.8,
-        "r3_win_rate": 0.333,
-        "r20_win_rate": 0.65,
-        "r20_diff": 4.65,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
-        "games_used": 10,
-        "date_utc": "2026-12-27T00:00Z"
-      },
-      "away": {
-        "id": "28",
-        "name": "Toronto Raptors",
-        "abbr": "TOR",
-        "score": 0,
-        "wins": 12,
-        "losses": 18,
-        "season_pct": 0.4,
-        "rest": 3,
-        "last_game": "2026-12-24",
+        "wins": 0,
+        "losses": 0,
+        "season_pct": 0.0,
+        "rest": 563,
+        "last_game": "2025-06-12",
         "r10_win_rate": 0.4,
-        "r10_diff": -6.3,
-        "r5_win_rate": 0.4,
-        "r5_diff": -10.4,
-        "r3_win_rate": 0.333,
-        "r20_win_rate": 0.35,
-        "r20_diff": -3.3,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
-        "games_used": 10,
-        "date_utc": "2026-12-27T00:00Z"
-      },
-      "signals": [
-        {
-          "name": "Mid-Season Form + Season Lead -> Home",
-          "win_rate": 79.2,
-          "roi_pct": 51.2,
-          "bets_yr": 182,
-          "confidence": "very_high",
-          "bet": "home",
-          "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
-          "realistic_edge": true,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 2.57,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.57/$10"
-        },
-        {
-          "name": "Home Form Edge +5pts -> Bet Home",
-          "win_rate": 76.9,
-          "roi_pct": 46.8,
-          "bets_yr": 221,
-          "confidence": "high",
-          "bet": "home",
-          "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
-          "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.2,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.20/$10"
-        },
-        {
-          "name": "Mild Form Edge -> Home",
-          "win_rate": 74.1,
-          "roi_pct": 41.5,
-          "bets_yr": 329,
-          "confidence": "high",
-          "bet": "home",
-          "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
-          "realistic_edge": true,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 1.76,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$1.76/$10"
-        },
-        {
-          "name": "Form Gap >8pts -> Bet In-Form Team",
-          "win_rate": 71.2,
-          "roi_pct": 36.0,
-          "bets_yr": 437,
-          "confidence": "high",
-          "bet": "home",
-          "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
-          "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 1.3,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$1.30/$10"
-        }
-      ],
-      "top_signal": {
-        "name": "Mid-Season Form + Season Lead -> Home",
-        "win_rate": 79.2,
-        "roi_pct": 51.2,
-        "bets_yr": 182,
-        "confidence": "very_high",
-        "bet": "home",
-        "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
-        "realistic_edge": true,
-        "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 2.57,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$2.57/$10"
-      },
-      "odds_22bet": {
-        "found": true,
-        "event_id": 782538931,
-        "o1": "Orlando Magic",
-        "o2": "Toronto Raptors",
-        "swapped": false,
-        "league": "NBA",
-        "moneyline": {
-          "home": 1.587,
-          "away": 2.462,
-          "found": true
-        },
-        "spread": {
-          "line": -2.5,
-          "home_odd": 1.775,
-          "away_odd": 2.085,
-          "found": true
-        },
-        "total": {
-          "line": 216.0,
-          "over": 1.916,
-          "under": 1.936,
-          "found": true
-        },
-        "ht_total": {
-          "line": 109.5,
-          "over": 1.81,
-          "under": 1.92,
-          "found": true
-        }
-      },
-      "card_color": "green"
-    },
-    {
-      "id": "401910192",
-      "name": "Detroit Pistons at Chicago Bulls",
-      "date_utc": "2026-12-27T01:00Z",
-      "state": "pre",
-      "status_name": "STATUS_SCHEDULED",
-      "clock": "0.0",
-      "period": 0,
-      "league": "NBA",
-      "home": {
-        "id": "4",
-        "name": "Chicago Bulls",
-        "abbr": "CHI",
-        "score": 0,
-        "wins": 13,
-        "losses": 17,
-        "season_pct": 0.43333333333333335,
-        "rest": 3,
-        "last_game": "2026-12-24",
-        "r10_win_rate": 0.5,
-        "r10_diff": 1.4,
+        "r10_diff": -4.6,
         "r5_win_rate": 0.6,
-        "r5_diff": 9.0,
-        "r3_win_rate": 0.333,
-        "r20_win_rate": 0.6,
-        "r20_diff": 3.25,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
+        "r5_diff": -2.6,
+        "r3_win_rate": 0.667,
+        "r20_win_rate": 0.45,
+        "r20_diff": -4.75,
+        "games_last_5d": 0,
+        "games_last_7d": 0,
         "games_used": 10,
-        "date_utc": "2026-12-27T01:00Z"
+        "date_utc": "2026-12-27T11:00:00Z"
       },
       "away": {
-        "id": "8",
-        "name": "Detroit Pistons",
-        "abbr": "DET",
+        "id": "R\u00edo Breog\u00e1n",
+        "name": "Rio Breogan",
+        "abbr": "RB",
         "score": 0,
-        "wins": 17,
-        "losses": 13,
-        "season_pct": 0.5666666666666667,
-        "rest": 3,
-        "last_game": "2026-12-24",
+        "wins": 9,
+        "losses": 11,
+        "season_pct": 0.45,
+        "rest": 187,
+        "last_game": "2026-06-23",
         "r10_win_rate": 0.4,
-        "r10_diff": -2.8,
-        "r5_win_rate": 0.4,
-        "r5_diff": -4.6,
+        "r10_diff": -4.0,
+        "r5_win_rate": 0.2,
+        "r5_diff": -11.0,
         "r3_win_rate": 0.333,
-        "r20_win_rate": 0.5,
-        "r20_diff": 0.35,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
+        "r20_win_rate": 0.45,
+        "r20_diff": -1.1,
+        "games_last_5d": 0,
+        "games_last_7d": 0,
         "games_used": 10,
-        "date_utc": "2026-12-27T01:00Z"
+        "date_utc": "2026-12-27T11:00:00Z"
       },
-      "signals": [
-        {
-          "name": "Mild Form Edge -> Home",
-          "win_rate": 74.1,
-          "roi_pct": 41.5,
-          "bets_yr": 329,
-          "confidence": "high",
-          "bet": "home",
-          "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
-          "realistic_edge": true,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 9.01,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$9.01/$10"
-        }
-      ],
-      "top_signal": {
-        "name": "Mild Form Edge -> Home",
-        "win_rate": 74.1,
-        "roi_pct": 41.5,
-        "bets_yr": 329,
-        "confidence": "high",
-        "bet": "home",
-        "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
-        "realistic_edge": true,
-        "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 9.01,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$9.01/$10"
-      },
+      "signals": [],
+      "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782553546,
-        "o1": "Chicago Bulls",
-        "o2": "Detroit Pistons",
+        "event_id": 782397007,
+        "o1": "Saski Baskonia",
+        "o2": "Rio Breogan",
         "swapped": false,
-        "league": "NBA",
+        "league": "Spain. Liga ACB",
         "moneyline": {
-          "home": 2.565,
-          "away": 1.547,
+          "home": 1.235,
+          "away": 4.3,
           "found": true
         },
         "spread": {
-          "line": 3.5,
-          "home_odd": 2.027,
-          "away_odd": 1.82,
+          "line": -8.5,
+          "home_odd": 1.774,
+          "away_odd": 2.064,
           "found": true
         },
         "total": {
-          "line": 225.5,
-          "over": 1.935,
+          "line": 194.5,
+          "over": 1.915,
           "under": 1.925,
           "found": true
         },
         "ht_total": {
-          "line": 110.5,
-          "over": 1.85,
-          "under": 1.87,
+          "line": 102.5,
+          "over": 1.89,
+          "under": 1.83,
           "found": true
         }
       },
-      "card_color": "green"
+      "card_color": "grey"
     },
     {
-      "id": "401910193",
-      "name": "Phoenix Suns at Dallas Mavericks",
-      "date_utc": "2026-12-27T01:00Z",
+      "id": "782408588",
+      "name": "Bilbao at La Laguna Tenerife",
+      "date_utc": "2026-12-27T12:00:00Z",
       "state": "pre",
       "status_name": "STATUS_SCHEDULED",
       "clock": "0.0",
       "period": 0,
-      "league": "NBA",
+      "league": "Spain \u2014 Liga ACB",
       "home": {
-        "id": "6",
-        "name": "Dallas Mavericks",
-        "abbr": "DAL",
+        "id": "La Laguna TFE",
+        "name": "La Laguna Tenerife",
+        "abbr": "LLT",
         "score": 0,
-        "wins": 18,
-        "losses": 11,
-        "season_pct": 0.6206896551724138,
-        "rest": 3,
-        "last_game": "2026-12-24",
+        "wins": 2,
+        "losses": 3,
+        "season_pct": 0.4,
+        "rest": 191,
+        "last_game": "2026-06-19",
         "r10_win_rate": 0.6,
-        "r10_diff": 5.0,
-        "r5_win_rate": 0.8,
-        "r5_diff": 8.0,
-        "r3_win_rate": 1.0,
-        "r20_win_rate": 0.65,
-        "r20_diff": 3.05,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
+        "r10_diff": 6.0,
+        "r5_win_rate": 0.4,
+        "r5_diff": -0.6,
+        "r3_win_rate": 0.333,
+        "r20_win_rate": 0.6,
+        "r20_diff": 5.55,
+        "games_last_5d": 0,
+        "games_last_7d": 0,
         "games_used": 10,
-        "date_utc": "2026-12-27T01:00Z"
+        "date_utc": "2026-12-27T12:00:00Z"
       },
       "away": {
-        "id": "21",
-        "name": "Phoenix Suns",
-        "abbr": "PHX",
+        "id": "Surne Bilbao",
+        "name": "Bilbao",
+        "abbr": "BIL",
         "score": 0,
-        "wins": 15,
-        "losses": 15,
-        "season_pct": 0.5,
-        "rest": 3,
-        "last_game": "2026-12-24",
+        "wins": 13,
+        "losses": 9,
+        "season_pct": 0.5909090909090909,
+        "rest": 186,
+        "last_game": "2026-06-24",
         "r10_win_rate": 0.6,
-        "r10_diff": -0.5,
-        "r5_win_rate": 0.8,
-        "r5_diff": 0.8,
-        "r3_win_rate": 0.667,
-        "r20_win_rate": 0.55,
-        "r20_diff": 0.3,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
+        "r10_diff": -2.0,
+        "r5_win_rate": 0.2,
+        "r5_diff": -14.0,
+        "r3_win_rate": 0.0,
+        "r20_win_rate": 0.65,
+        "r20_diff": 2.6,
+        "games_last_5d": 0,
+        "games_last_7d": 0,
         "games_used": 10,
-        "date_utc": "2026-12-27T01:00Z"
+        "date_utc": "2026-12-27T12:00:00Z"
       },
       "signals": [
-        {
-          "name": "Mid-Season Form + Season Lead -> Home",
-          "win_rate": 79.2,
-          "roi_pct": 51.2,
-          "bets_yr": 182,
-          "confidence": "very_high",
-          "bet": "home",
-          "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
-          "realistic_edge": true,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 3.3,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$3.30/$10"
-        },
         {
           "name": "Home Form Edge +5pts -> Bet Home",
           "win_rate": 76.9,
@@ -701,11 +291,17 @@
           "bet": "home",
           "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
           "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.91,
+          "league_win_rate": 80.4,
+          "league_roi_pct": 53.5,
+          "league_bets": 347,
+          "league_data_status": "verified",
+          "league_ats_wr": 64.8,
+          "league_ats_safe": true,
+          "bet_recommendation": "handicap_or_moneyline",
+          "ml_ev_per_10": 1.25,
+          "hcap_ev_per_10": 1.92,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.91/$10"
+          "best_bet_reason": "Team Wins EV +$1.25/$10 is higher AND simpler"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -716,11 +312,17 @@
           "bet": "home",
           "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
           "realistic_edge": true,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 2.44,
+          "league_win_rate": 77.14,
+          "league_roi_pct": 47.27,
+          "league_bets": 490,
+          "league_data_status": "verified",
+          "league_ats_wr": 63.1,
+          "league_ats_safe": true,
+          "bet_recommendation": "handicap_or_moneyline",
+          "ml_ev_per_10": 0.79,
+          "hcap_ev_per_10": 1.6,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.44/$10"
+          "best_bet_reason": "Team Wins EV +$0.79/$10 is higher AND simpler"
         },
         {
           "name": "Mild Form Diff Gap 5-8 -> Better",
@@ -731,204 +333,65 @@
           "bet": "home",
           "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
           "realistic_edge": true,
-          "league_data_status": "no_mapping",
+          "league_win_rate": 62.61,
+          "league_roi_pct": 19.52,
+          "league_bets": 238,
+          "league_data_status": "verified",
           "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 0.26,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$0.26/$10"
-        }
-      ],
-      "top_signal": {
-        "name": "Mid-Season Form + Season Lead -> Home",
-        "win_rate": 79.2,
-        "roi_pct": 51.2,
-        "bets_yr": 182,
-        "confidence": "very_high",
-        "bet": "home",
-        "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
-        "realistic_edge": true,
-        "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 3.3,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$3.30/$10"
-      },
-      "odds_22bet": {
-        "found": true,
-        "event_id": 782539397,
-        "o1": "Dallas Mavericks",
-        "o2": "Phoenix Suns",
-        "swapped": false,
-        "league": "NBA",
-        "moneyline": {
-          "home": 1.679,
-          "away": 2.269,
-          "found": true
-        },
-        "spread": {
-          "line": -1.5,
-          "home_odd": 1.767,
-          "away_odd": 2.097,
-          "found": true
-        },
-        "total": {
-          "line": 220.5,
-          "over": 1.93,
-          "under": 1.93,
-          "found": true
-        },
-        "ht_total": {
-          "line": 111.5,
-          "over": 1.87,
-          "under": 1.85,
-          "found": true
-        }
-      },
-      "card_color": "green"
-    },
-    {
-      "id": "401910194",
-      "name": "Memphis Grizzlies at LA Clippers",
-      "date_utc": "2026-12-27T03:30Z",
-      "state": "pre",
-      "status_name": "STATUS_SCHEDULED",
-      "clock": "0.0",
-      "period": 0,
-      "league": "NBA",
-      "home": {
-        "id": "12",
-        "name": "LA Clippers",
-        "abbr": "LAC",
-        "score": 0,
-        "wins": 6,
-        "losses": 23,
-        "season_pct": 0.20689655172413793,
-        "rest": 3,
-        "last_game": "2026-12-24",
-        "r10_win_rate": 0.2,
-        "r10_diff": -8.7,
-        "r5_win_rate": 0.2,
-        "r5_diff": -15.0,
-        "r3_win_rate": 0.333,
-        "r20_win_rate": 0.2,
-        "r20_diff": -9.05,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
-        "games_used": 10,
-        "date_utc": "2026-12-27T03:30Z"
-      },
-      "away": {
-        "id": "29",
-        "name": "Memphis Grizzlies",
-        "abbr": "MEM",
-        "score": 0,
-        "wins": 21,
-        "losses": 11,
-        "season_pct": 0.65625,
-        "rest": 3,
-        "last_game": "2026-12-24",
-        "r10_win_rate": 0.6,
-        "r10_diff": 4.7,
-        "r5_win_rate": 0.6,
-        "r5_diff": 4.0,
-        "r3_win_rate": 0.667,
-        "r20_win_rate": 0.65,
-        "r20_diff": 5.95,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
-        "games_used": 10,
-        "date_utc": "2026-12-27T03:30Z"
-      },
-      "signals": [
-        {
-          "name": "Form Gap >8pts -> Bet In-Form Team",
-          "win_rate": 71.2,
-          "roi_pct": 36.0,
-          "bets_yr": 437,
-          "confidence": "high",
-          "bet": "away",
-          "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
-          "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": -0.87,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
-        },
-        {
-          "name": "Win-Rate Gap >25% -> Bet Favourite",
-          "win_rate": 68.7,
-          "roi_pct": 31.2,
-          "bets_yr": 479,
-          "confidence": "medium",
-          "bet": "away",
-          "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
-          "realistic_edge": false,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": -1.19,
-          "best_bet_type": "skip",
-          "best_bet_reason": "Team Wins -EV; skip"
-        },
-        {
-          "name": "Away +30% WR Edge + Rested",
-          "win_rate": 64.1,
-          "roi_pct": 22.4,
-          "bets_yr": 81,
-          "confidence": "medium",
-          "bet": "away",
-          "note": "Away WR beats home by 30%+ and away team is rested (2+ days).",
-          "realistic_edge": true,
-          "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": -1.78,
+          "ml_ev_per_10": -1.24,
           "best_bet_type": "skip",
           "best_bet_reason": "Team Wins -EV; skip"
         }
       ],
       "top_signal": {
-        "name": "Form Gap >8pts -> Bet In-Form Team",
-        "win_rate": 71.2,
-        "roi_pct": 36.0,
-        "bets_yr": 437,
+        "name": "Home Form Edge +5pts -> Bet Home",
+        "win_rate": 76.9,
+        "roi_pct": 46.8,
+        "bets_yr": 221,
         "confidence": "high",
-        "bet": "away",
-        "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
+        "bet": "home",
+        "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
         "realistic_edge": false,
-        "league_data_status": "no_mapping",
-        "bet_recommendation": "handicap",
-        "ml_ev_per_10": -0.87,
-        "best_bet_type": "skip",
-        "best_bet_reason": "Team Wins -EV; skip"
+        "league_win_rate": 80.4,
+        "league_roi_pct": 53.5,
+        "league_bets": 347,
+        "league_data_status": "verified",
+        "league_ats_wr": 64.8,
+        "league_ats_safe": true,
+        "bet_recommendation": "handicap_or_moneyline",
+        "ml_ev_per_10": 1.25,
+        "hcap_ev_per_10": 1.92,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$1.25/$10 is higher AND simpler"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782539697,
-        "o1": "Los Angeles Clippers",
-        "o2": "Memphis Grizzlies",
+        "event_id": 782408588,
+        "o1": "La Laguna Tenerife",
+        "o2": "Bilbao",
         "swapped": false,
-        "league": "NBA",
+        "league": "Spain. Liga ACB",
         "moneyline": {
-          "home": 3.89,
-          "away": 1.283,
+          "home": 1.399,
+          "away": 3.06,
           "found": true
         },
         "spread": {
-          "line": 8.5,
-          "home_odd": 1.992,
-          "away_odd": 1.849,
+          "line": -5.5,
+          "home_odd": 1.839,
+          "away_odd": 1.983,
           "found": true
         },
         "total": {
-          "line": 222.0,
-          "over": 1.926,
-          "under": 1.926,
+          "line": 177.0,
+          "over": 1.921,
+          "under": 1.911,
           "found": true
         },
         "ht_total": {
-          "line": 106.5,
-          "over": 1.88,
-          "under": 1.84,
+          "line": 91.5,
+          "over": 1.86,
+          "under": 1.88,
           "found": true
         }
       },
@@ -998,10 +461,7 @@
           "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 4.76,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$4.76/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Rest Edge + Season Lead -> Bet Home",
@@ -1013,10 +473,7 @@
           "note": "Home has 2+ day rest advantage AND >10% season win% lead. Heavy favourite (-200 to -400). Use as spread/ATS or parlay leg.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 4.43,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$4.43/$10"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "Home Form Edge +5pts -> Bet Home",
@@ -1028,10 +485,7 @@
           "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 4.33,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$4.33/$10"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -1043,10 +497,7 @@
           "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 3.81,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$3.81/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Home Consistency Edge -> Home",
@@ -1058,10 +509,7 @@
           "note": "Home 10g diff >+5 AND 5g diff >+5. Sustained dominance, not a fluke. Strong ATS signal.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 3.55,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$3.55/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Mild Form Diff Gap 5-8 -> Better",
@@ -1073,10 +521,7 @@
           "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 1.39,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$1.39/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Away B2B -> Bet Home",
@@ -1088,10 +533,7 @@
           "note": "Away team on back-to-back (1 day rest). Home team rested 2+ days.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 1.18,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$1.18/$10"
+          "bet_recommendation": "moneyline"
         }
       ],
       "top_signal": {
@@ -1104,41 +546,14 @@
         "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 4.76,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$4.76/$10"
+        "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782745637,
-        "o1": "Golden State Warriors (cyber)",
-        "o2": "Houston Rockets (cyber)",
-        "swapped": true,
-        "league": "NBA 2K26. Cyber League",
-        "moneyline": {
-          "home": 1.864,
-          "away": 1.94,
-          "found": true
-        },
-        "spread": {
-          "line": -1.5,
-          "home_odd": 1.875,
-          "away_odd": 1.925,
-          "found": true
-        },
-        "total": {
-          "line": 233.5,
-          "over": 1.9,
-          "under": 1.9,
-          "found": true
-        },
-        "ht_total": {
-          "line": 118.5,
-          "over": 1.885,
-          "under": 1.915,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "green"
     },
@@ -1181,30 +596,84 @@
         "wins": 12,
         "losses": 20,
         "season_pct": 0.375,
-        "rest": 3,
-        "last_game": "2026-12-24",
-        "r10_win_rate": 0.4,
-        "r10_diff": -4.8,
-        "r5_win_rate": 0.4,
-        "r5_diff": -2.2,
-        "r3_win_rate": 0.333,
-        "r20_win_rate": 0.35,
-        "r20_diff": -6.65,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
+        "rest": 1,
+        "last_game": "2026-12-26",
+        "r10_win_rate": 0.5,
+        "r10_diff": -3.4,
+        "r5_win_rate": 0.6,
+        "r5_diff": 0.8,
+        "r3_win_rate": 0.667,
+        "r20_win_rate": 0.4,
+        "r20_diff": -5.5,
+        "games_last_5d": 3,
+        "games_last_7d": 4,
         "games_used": 10,
         "date_utc": "2026-12-27T23:00Z"
       },
-      "signals": [],
-      "top_signal": null,
-      "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+      "signals": [
+        {
+          "name": "Away B2B -> Bet Home",
+          "win_rate": 60.0,
+          "roi_pct": 14.5,
+          "bets_yr": 274,
+          "confidence": "medium",
+          "bet": "home",
+          "note": "Away team on back-to-back (1 day rest). Home team rested 2+ days.",
+          "realistic_edge": true,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -0.5,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
+        }
+      ],
+      "top_signal": {
+        "name": "Away B2B -> Bet Home",
+        "win_rate": 60.0,
+        "roi_pct": 14.5,
+        "bets_yr": 274,
+        "confidence": "medium",
+        "bet": "home",
+        "note": "Away team on back-to-back (1 day rest). Home team rested 2+ days.",
+        "realistic_edge": true,
+        "league_data_status": "no_mapping",
+        "bet_recommendation": "moneyline",
+        "ml_ev_per_10": -0.5,
+        "best_bet_type": "skip",
+        "best_bet_reason": "Team Wins -EV; skip"
       },
-      "card_color": "grey"
+      "odds_22bet": {
+        "found": true,
+        "event_id": 782774421,
+        "o1": "Cleveland Cavaliers (cyber)",
+        "o2": "Minnesota Timberwolves (cyber)",
+        "swapped": false,
+        "league": "NBA 2K26. Cyber League",
+        "moneyline": {
+          "home": 1.584,
+          "away": 2.25,
+          "found": true
+        },
+        "spread": {
+          "line": 1.5,
+          "home_odd": 1.552,
+          "away_odd": 2.315,
+          "found": true
+        },
+        "total": {
+          "line": 204.5,
+          "over": 1.93,
+          "under": 1.87,
+          "found": true
+        },
+        "ht_total": {
+          "line": 104.5,
+          "over": 1.85,
+          "under": 1.95,
+          "found": true
+        }
+      },
+      "card_color": "amber"
     },
     {
       "id": "401910197",
@@ -1242,9 +711,9 @@
         "name": "Charlotte Hornets",
         "abbr": "CHA",
         "score": 0,
-        "wins": 11,
+        "wins": 12,
         "losses": 18,
-        "season_pct": 0.3793103448275862,
+        "season_pct": 0.4,
         "rest": 3,
         "last_game": "2026-12-24",
         "r10_win_rate": 0.6,
@@ -1270,10 +739,7 @@
           "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 10.04,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$10.04/$10"
+          "bet_recommendation": "moneyline"
         }
       ],
       "top_signal": {
@@ -1286,41 +752,14 @@
         "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 10.04,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$10.04/$10"
+        "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782734970,
-        "o1": "Atlanta Hawks",
-        "o2": "Charlotte Hornets",
-        "swapped": false,
-        "league": "NBA",
-        "moneyline": {
-          "home": 1.34,
-          "away": 3.28,
-          "found": true
-        },
-        "spread": {
-          "line": -5.5,
-          "home_odd": 1.645,
-          "away_odd": 2.17,
-          "found": true
-        },
-        "total": {
-          "line": 232.5,
-          "over": 1.91,
-          "under": 1.832,
-          "found": true
-        },
-        "ht_total": {
-          "line": 119.5,
-          "over": 1.864,
-          "under": 1.896,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "amber"
     },
@@ -1389,9 +828,9 @@
           "realistic_edge": false,
           "league_data_status": "no_mapping",
           "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.17,
+          "ml_ev_per_10": 3.19,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.17/$10"
+          "best_bet_reason": "Team Wins EV +$3.19/$10"
         },
         {
           "name": "Cold 3-Game Home Streak -> Fade Home",
@@ -1404,9 +843,9 @@
           "realistic_edge": true,
           "league_data_status": "no_mapping",
           "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 0.95,
+          "ml_ev_per_10": 1.87,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$0.95/$10"
+          "best_bet_reason": "Team Wins EV +$1.87/$10"
         },
         {
           "name": "Mild Form Diff Gap 5-8 -> Better",
@@ -1419,9 +858,9 @@
           "realistic_edge": true,
           "league_data_status": "no_mapping",
           "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 0.83,
+          "ml_ev_per_10": 1.73,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$0.83/$10"
+          "best_bet_reason": "Team Wins EV +$1.73/$10"
         }
       ],
       "top_signal": {
@@ -1435,38 +874,38 @@
         "realistic_edge": false,
         "league_data_status": "no_mapping",
         "bet_recommendation": "handicap",
-        "ml_ev_per_10": 2.17,
+        "ml_ev_per_10": 3.19,
         "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$2.17/$10"
+        "best_bet_reason": "Team Wins EV +$3.19/$10"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782538625,
+        "event_id": 782756989,
         "o1": "Brooklyn Nets",
         "o2": "New Orleans Pelicans",
         "swapped": true,
         "league": "NBA",
         "moneyline": {
-          "home": 2.118,
-          "away": 1.772,
+          "home": 1.88,
+          "away": 1.92,
           "found": true
         },
         "spread": {
-          "line": 1.5,
-          "home_odd": 1.983,
-          "away_odd": 1.88,
+          "line": -1.5,
+          "home_odd": 1.984,
+          "away_odd": 1.768,
           "found": true
         },
         "total": {
-          "line": 222.0,
-          "over": 1.916,
-          "under": 1.936,
+          "line": 220.5,
+          "over": 1.856,
+          "under": 1.848,
           "found": true
         },
         "ht_total": {
-          "line": 112.5,
-          "over": 1.87,
-          "under": 1.85,
+          "line": 110.5,
+          "over": 1.965,
+          "under": 1.75,
           "found": true
         }
       },
@@ -1537,9 +976,9 @@
           "realistic_edge": true,
           "league_data_status": "no_mapping",
           "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 2.57,
+          "ml_ev_per_10": 13.89,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.57/$10"
+          "best_bet_reason": "Team Wins EV +$13.89/$10"
         },
         {
           "name": "Home Form Edge +5pts -> Bet Home",
@@ -1552,9 +991,9 @@
           "realistic_edge": false,
           "league_data_status": "no_mapping",
           "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.2,
+          "ml_ev_per_10": 13.19,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.20/$10"
+          "best_bet_reason": "Team Wins EV +$13.19/$10"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -1567,9 +1006,9 @@
           "realistic_edge": true,
           "league_data_status": "no_mapping",
           "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 1.76,
+          "ml_ev_per_10": 12.35,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$1.76/$10"
+          "best_bet_reason": "Team Wins EV +$12.35/$10"
         },
         {
           "name": "Form Gap >8pts -> Bet In-Form Team",
@@ -1582,9 +1021,9 @@
           "realistic_edge": false,
           "league_data_status": "no_mapping",
           "bet_recommendation": "handicap",
-          "ml_ev_per_10": 1.3,
+          "ml_ev_per_10": 11.47,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$1.30/$10"
+          "best_bet_reason": "Team Wins EV +$11.47/$10"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -1597,9 +1036,9 @@
           "realistic_edge": false,
           "league_data_status": "no_mapping",
           "bet_recommendation": "handicap",
-          "ml_ev_per_10": 0.9,
+          "ml_ev_per_10": 10.72,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$0.90/$10"
+          "best_bet_reason": "Team Wins EV +$10.72/$10"
         }
       ],
       "top_signal": {
@@ -1613,38 +1052,38 @@
         "realistic_edge": true,
         "league_data_status": "no_mapping",
         "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 2.57,
+        "ml_ev_per_10": 13.89,
         "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$2.57/$10"
+        "best_bet_reason": "Team Wins EV +$13.89/$10"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782538931,
+        "event_id": 782764886,
         "o1": "Orlando Magic",
         "o2": "Toronto Raptors",
         "swapped": false,
         "league": "NBA",
         "moneyline": {
-          "home": 1.587,
-          "away": 2.462,
+          "home": 3.016,
+          "away": 1.385,
           "found": true
         },
         "spread": {
-          "line": -2.5,
-          "home_odd": 1.775,
-          "away_odd": 2.085,
+          "line": 4.5,
+          "home_odd": 2.175,
+          "away_odd": 1.64,
           "found": true
         },
         "total": {
-          "line": 216.0,
-          "over": 1.916,
-          "under": 1.936,
+          "line": 207.5,
+          "over": 1.9,
+          "under": 1.9,
           "found": true
         },
         "ht_total": {
-          "line": 109.5,
-          "over": 1.81,
-          "under": 1.92,
+          "line": 100.5,
+          "over": 1.83,
+          "under": 1.93,
           "found": true
         }
       },
@@ -1687,8 +1126,8 @@
         "abbr": "UTAH",
         "score": 0,
         "wins": 8,
-        "losses": 23,
-        "season_pct": 0.25806451612903225,
+        "losses": 24,
+        "season_pct": 0.25,
         "rest": 3,
         "last_game": "2026-12-24",
         "r10_win_rate": 0.4,
@@ -1714,10 +1153,7 @@
           "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 3.43,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$3.43/$10"
+          "bet_recommendation": "moneyline"
         }
       ],
       "top_signal": {
@@ -1730,41 +1166,14 @@
         "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 3.43,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$3.43/$10"
+        "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782538305,
-        "o1": "Utah Jazz",
-        "o2": "Indiana Pacers",
-        "swapped": true,
-        "league": "NBA",
-        "moneyline": {
-          "home": 1.72,
-          "away": 2.198,
-          "found": true
-        },
-        "spread": {
-          "line": -1.5,
-          "home_odd": 1.807,
-          "away_odd": 2.044,
-          "found": true
-        },
-        "total": {
-          "line": 232.0,
-          "over": 1.926,
-          "under": 1.926,
-          "found": true
-        },
-        "ht_total": {
-          "line": 115.5,
-          "over": 1.86,
-          "under": 1.86,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "amber"
     },
@@ -1807,17 +1216,17 @@
         "wins": 17,
         "losses": 14,
         "season_pct": 0.5483870967741935,
-        "rest": 4,
-        "last_game": "2026-12-24",
+        "rest": 2,
+        "last_game": "2026-12-26",
         "r10_win_rate": 0.3,
-        "r10_diff": -6.5,
+        "r10_diff": -6.6,
         "r5_win_rate": 0.4,
-        "r5_diff": -2.0,
-        "r3_win_rate": 0.333,
-        "r20_win_rate": 0.5,
-        "r20_diff": 0.25,
-        "games_last_5d": 1,
-        "games_last_7d": 2,
+        "r5_diff": -2.2,
+        "r3_win_rate": 0.0,
+        "r20_win_rate": 0.45,
+        "r20_diff": -0.75,
+        "games_last_5d": 2,
+        "games_last_7d": 3,
         "games_used": 10,
         "date_utc": "2026-12-28T00:00Z"
       },
@@ -1825,32 +1234,32 @@
       "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782553546,
+        "event_id": 782774439,
         "o1": "Chicago Bulls",
         "o2": "Detroit Pistons",
         "swapped": true,
         "league": "NBA",
         "moneyline": {
-          "home": 1.547,
-          "away": 2.565,
+          "home": 1.675,
+          "away": 2.19,
           "found": true
         },
         "spread": {
-          "line": -3.5,
-          "home_odd": 1.82,
-          "away_odd": 2.027,
+          "line": 1.5,
+          "home_odd": 1.575,
+          "away_odd": 2.3,
           "found": true
         },
         "total": {
-          "line": 225.5,
-          "over": 1.935,
-          "under": 1.925,
+          "line": 227.5,
+          "over": 1.895,
+          "under": 1.85,
           "found": true
         },
         "ht_total": {
-          "line": 110.5,
-          "over": 1.85,
-          "under": 1.87,
+          "line": 112.5,
+          "over": 1.896,
+          "under": 1.865,
           "found": true
         }
       },
@@ -1893,8 +1302,8 @@
         "abbr": "ATL",
         "score": 0,
         "wins": 18,
-        "losses": 11,
-        "season_pct": 0.6206896551724138,
+        "losses": 12,
+        "season_pct": 0.6,
         "rest": 4,
         "last_game": "2026-12-24",
         "r10_win_rate": 0.5,
@@ -1920,10 +1329,7 @@
           "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 15.98,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$15.98/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Home Form Edge +5pts -> Bet Home",
@@ -1935,10 +1341,7 @@
           "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 15.22,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$15.22/$10"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "20g Hot Home + WR Edge -> Home",
@@ -1950,10 +1353,7 @@
           "note": "Home WR in last 20 games >65% AND 10g WR edge >10%. Established hot team.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 15.09,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$15.09/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -1965,10 +1365,7 @@
           "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 14.3,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$14.30/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Home Consistency Edge -> Home",
@@ -1980,10 +1377,7 @@
           "note": "Home 10g diff >+5 AND 5g diff >+5. Sustained dominance, not a fluke. Strong ATS signal.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 13.85,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$13.85/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -1995,10 +1389,7 @@
           "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 12.53,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$12.53/$10"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "Mild Form Diff Gap 5-8 -> Better",
@@ -2010,10 +1401,7 @@
           "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 10.04,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$10.04/$10"
+          "bet_recommendation": "moneyline"
         }
       ],
       "top_signal": {
@@ -2026,41 +1414,14 @@
         "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 15.98,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$15.98/$10"
+        "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782734970,
-        "o1": "Atlanta Hawks",
-        "o2": "Charlotte Hornets",
-        "swapped": true,
-        "league": "NBA",
-        "moneyline": {
-          "home": 3.28,
-          "away": 1.34,
-          "found": true
-        },
-        "spread": {
-          "line": 5.5,
-          "home_odd": 2.17,
-          "away_odd": 1.645,
-          "found": true
-        },
-        "total": {
-          "line": 232.5,
-          "over": 1.91,
-          "under": 1.832,
-          "found": true
-        },
-        "ht_total": {
-          "line": 119.5,
-          "over": 1.864,
-          "under": 1.896,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "green"
     },
@@ -2100,9 +1461,9 @@
         "name": "Indiana Pacers",
         "abbr": "IND",
         "score": 0,
-        "wins": 13,
+        "wins": 14,
         "losses": 17,
-        "season_pct": 0.43333333333333335,
+        "season_pct": 0.45161290322580644,
         "rest": 4,
         "last_game": "2026-12-24",
         "r10_win_rate": 0.7,
@@ -2128,10 +1489,7 @@
           "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 0.51,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$0.51/$10"
+          "bet_recommendation": "moneyline"
         }
       ],
       "top_signal": {
@@ -2144,41 +1502,14 @@
         "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 0.51,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$0.51/$10"
+        "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782538305,
-        "o1": "Utah Jazz",
-        "o2": "Indiana Pacers",
-        "swapped": false,
-        "league": "NBA",
-        "moneyline": {
-          "home": 2.198,
-          "away": 1.72,
-          "found": true
-        },
-        "spread": {
-          "line": 1.5,
-          "home_odd": 2.044,
-          "away_odd": 1.807,
-          "found": true
-        },
-        "total": {
-          "line": 232.0,
-          "over": 1.926,
-          "under": 1.926,
-          "found": true
-        },
-        "ht_total": {
-          "line": 115.5,
-          "over": 1.86,
-          "under": 1.86,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "amber"
     },
@@ -2239,32 +1570,32 @@
       "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782745637,
-        "o1": "Golden State Warriors (cyber)",
-        "o2": "Houston Rockets (cyber)",
+        "event_id": 782774421,
+        "o1": "Cleveland Cavaliers (cyber)",
+        "o2": "Minnesota Timberwolves (cyber)",
         "swapped": false,
         "league": "NBA 2K26. Cyber League",
         "moneyline": {
-          "home": 1.94,
-          "away": 1.864,
+          "home": 1.584,
+          "away": 2.25,
           "found": true
         },
         "spread": {
           "line": 1.5,
-          "home_odd": 1.925,
-          "away_odd": 1.875,
+          "home_odd": 1.552,
+          "away_odd": 2.315,
           "found": true
         },
         "total": {
-          "line": 233.5,
-          "over": 1.9,
-          "under": 1.9,
+          "line": 204.5,
+          "over": 1.93,
+          "under": 1.87,
           "found": true
         },
         "ht_total": {
-          "line": 118.5,
-          "over": 1.885,
-          "under": 1.915,
+          "line": 104.5,
+          "over": 1.85,
+          "under": 1.95,
           "found": true
         }
       },
@@ -2326,11 +1657,35 @@
       "signals": [],
       "top_signal": null,
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782774432,
+        "o1": "Philadelphia 76ers (cyber)",
+        "o2": "Boston Celtics (cyber)",
+        "swapped": true,
+        "league": "NBA 2K27. Cyber League",
+        "moneyline": {
+          "home": 4.88,
+          "away": 1.104,
+          "found": true
+        },
+        "spread": {
+          "line": 6.5,
+          "home_odd": 3.24,
+          "away_odd": 1.285,
+          "found": true
+        },
+        "total": {
+          "line": 211.5,
+          "over": 1.9,
+          "under": 1.9,
+          "found": true
+        },
+        "ht_total": {
+          "line": 111.5,
+          "over": 1.92,
+          "under": 1.88,
+          "found": true
+        }
       },
       "card_color": "grey"
     },
@@ -2403,20 +1758,20 @@
         },
         "spread": {
           "line": 8.5,
-          "home_odd": 1.992,
-          "away_odd": 1.849,
+          "home_odd": 1.993,
+          "away_odd": 1.848,
           "found": true
         },
         "total": {
-          "line": 222.0,
-          "over": 1.926,
-          "under": 1.926,
+          "line": 222.5,
+          "over": 1.93,
+          "under": 1.93,
           "found": true
         },
         "ht_total": {
           "line": 106.5,
-          "over": 1.88,
-          "under": 1.84,
+          "over": 1.87,
+          "under": 1.85,
           "found": true
         }
       },
@@ -2487,9 +1842,9 @@
           "realistic_edge": false,
           "league_data_status": "no_mapping",
           "bet_recommendation": "handicap",
-          "ml_ev_per_10": 6.91,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$6.91/$10"
+          "ml_ev_per_10": -0.49,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         }
       ],
       "top_signal": {
@@ -2503,38 +1858,38 @@
         "realistic_edge": false,
         "league_data_status": "no_mapping",
         "bet_recommendation": "handicap",
-        "ml_ev_per_10": 6.91,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$6.91/$10"
+        "ml_ev_per_10": -0.49,
+        "best_bet_type": "skip",
+        "best_bet_reason": "Team Wins -EV; skip"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782538931,
+        "event_id": 782764886,
         "o1": "Orlando Magic",
         "o2": "Toronto Raptors",
         "swapped": true,
         "league": "NBA",
         "moneyline": {
-          "home": 2.462,
-          "away": 1.587,
+          "home": 1.385,
+          "away": 3.016,
           "found": true
         },
         "spread": {
-          "line": 2.5,
-          "home_odd": 2.085,
-          "away_odd": 1.775,
+          "line": -4.5,
+          "home_odd": 1.64,
+          "away_odd": 2.175,
           "found": true
         },
         "total": {
-          "line": 216.0,
-          "over": 1.916,
-          "under": 1.936,
+          "line": 207.5,
+          "over": 1.9,
+          "under": 1.9,
           "found": true
         },
         "ht_total": {
-          "line": 109.5,
-          "over": 1.81,
-          "under": 1.92,
+          "line": 100.5,
+          "over": 1.83,
+          "under": 1.93,
           "found": true
         }
       },
@@ -2604,7 +1959,10 @@
           "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 28.65,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$28.65/$10"
         },
         {
           "name": "Home Form Edge +5pts -> Bet Home",
@@ -2616,7 +1974,10 @@
           "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap"
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 27.53,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$27.53/$10"
         },
         {
           "name": "20g Hot Home + WR Edge -> Home",
@@ -2628,7 +1989,10 @@
           "note": "Home WR in last 20 games >65% AND 10g WR edge >10%. Established hot team.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 27.33,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$27.33/$10"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -2640,7 +2004,10 @@
           "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 26.16,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$26.16/$10"
         },
         {
           "name": "Home Consistency Edge -> Home",
@@ -2652,7 +2019,10 @@
           "note": "Home 10g diff >+5 AND 5g diff >+5. Sustained dominance, not a fluke. Strong ATS signal.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 25.48,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$25.48/$10"
         },
         {
           "name": "Form Gap >8pts -> Bet In-Form Team",
@@ -2664,7 +2034,10 @@
           "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap"
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 24.75,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$24.75/$10"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -2676,7 +2049,10 @@
           "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap"
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 23.53,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$23.53/$10"
         }
       ],
       "top_signal": {
@@ -2689,14 +2065,41 @@
         "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline"
+        "bet_recommendation": "moneyline",
+        "ml_ev_per_10": 28.65,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$28.65/$10"
       },
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782774432,
+        "o1": "Philadelphia 76ers (cyber)",
+        "o2": "Boston Celtics (cyber)",
+        "swapped": true,
+        "league": "NBA 2K27. Cyber League",
+        "moneyline": {
+          "home": 4.88,
+          "away": 1.104,
+          "found": true
+        },
+        "spread": {
+          "line": 6.5,
+          "home_odd": 3.24,
+          "away_odd": 1.285,
+          "found": true
+        },
+        "total": {
+          "line": 211.5,
+          "over": 1.9,
+          "under": 1.9,
+          "found": true
+        },
+        "ht_total": {
+          "line": 111.5,
+          "over": 1.92,
+          "under": 1.88,
+          "found": true
+        }
       },
       "card_color": "green"
     },
@@ -2765,9 +2168,9 @@
           "realistic_edge": false,
           "league_data_status": "no_mapping",
           "bet_recommendation": "handicap",
-          "ml_ev_per_10": 7.81,
+          "ml_ev_per_10": 10.14,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$7.81/$10"
+          "best_bet_reason": "Team Wins EV +$10.14/$10"
         }
       ],
       "top_signal": {
@@ -2781,38 +2184,38 @@
         "realistic_edge": false,
         "league_data_status": "no_mapping",
         "bet_recommendation": "handicap",
-        "ml_ev_per_10": 7.81,
+        "ml_ev_per_10": 10.14,
         "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$7.81/$10"
+        "best_bet_reason": "Team Wins EV +$10.14/$10"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782539397,
+        "event_id": 782774431,
         "o1": "Dallas Mavericks",
         "o2": "Phoenix Suns",
         "swapped": true,
         "league": "NBA",
         "moneyline": {
-          "home": 2.269,
-          "away": 1.679,
+          "home": 2.565,
+          "away": 1.51,
           "found": true
         },
         "spread": {
-          "line": 1.5,
-          "home_odd": 2.097,
-          "away_odd": 1.767,
+          "line": 3.5,
+          "home_odd": 2.144,
+          "away_odd": 1.66,
           "found": true
         },
         "total": {
-          "line": 220.5,
-          "over": 1.93,
-          "under": 1.93,
+          "line": 213.5,
+          "over": 1.88,
+          "under": 1.92,
           "found": true
         },
         "ht_total": {
-          "line": 111.5,
-          "over": 1.87,
-          "under": 1.85,
+          "line": 109.5,
+          "over": 1.93,
+          "under": 1.83,
           "found": true
         }
       },
@@ -2882,7 +2285,10 @@
           "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap"
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 2.18,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$2.18/$10"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -2894,7 +2300,10 @@
           "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 1.74,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$1.74/$10"
         },
         {
           "name": "Mild Form Diff Gap 5-8 -> Better",
@@ -2906,7 +2315,10 @@
           "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -0.32,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         }
       ],
       "top_signal": {
@@ -2919,37 +2331,40 @@
         "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
         "realistic_edge": false,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "handicap"
+        "bet_recommendation": "handicap",
+        "ml_ev_per_10": 2.18,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$2.18/$10"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782732927,
-        "o1": "Minnesota Timberwolves (cyber)",
-        "o2": "Indiana Pacers (cyber)",
-        "swapped": true,
+        "event_id": 782774421,
+        "o1": "Cleveland Cavaliers (cyber)",
+        "o2": "Minnesota Timberwolves (cyber)",
+        "swapped": false,
         "league": "NBA 2K26. Cyber League",
         "moneyline": {
-          "home": null,
-          "away": null,
-          "found": false
+          "home": 1.584,
+          "away": 2.25,
+          "found": true
         },
         "spread": {
-          "line": null,
-          "home_odd": null,
-          "away_odd": null,
-          "found": false
+          "line": 1.5,
+          "home_odd": 1.552,
+          "away_odd": 2.315,
+          "found": true
         },
         "total": {
-          "line": null,
-          "over": null,
-          "under": null,
-          "found": false
+          "line": 204.5,
+          "over": 1.93,
+          "under": 1.87,
+          "found": true
         },
         "ht_total": {
-          "line": null,
-          "over": null,
-          "under": null,
-          "found": false
+          "line": 104.5,
+          "over": 1.85,
+          "under": 1.95,
+          "found": true
         }
       },
       "card_color": "green"
@@ -3475,7 +2890,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 63.0,
           "league_ats_safe": true,
-          "bet_recommendation": "handicap_or_moneyline"
+          "bet_recommendation": "handicap_or_moneyline",
+          "ml_ev_per_10": 1.11,
+          "hcap_ev_per_10": 0.07,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$1.11/$10 is higher AND simpler"
         },
         {
           "name": "Form Gap >8pts -> Bet In-Form Team",
@@ -3492,7 +2911,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 53.2,
           "league_ats_safe": true,
-          "bet_recommendation": "handicap_or_moneyline"
+          "bet_recommendation": "handicap_or_moneyline",
+          "ml_ev_per_10": 10.53,
+          "hcap_ev_per_10": 2.58,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$10.53/$10 is higher AND simpler"
         },
         {
           "name": "Elite vs Elite -> Home (HCA)",
@@ -3507,7 +2930,10 @@
           "league_roi_pct": 16.12,
           "league_bets": 194,
           "league_data_status": "verified",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -1.09,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         }
       ],
       "top_signal": {
@@ -3525,14 +2951,42 @@
         "league_data_status": "verified",
         "league_ats_wr": 63.0,
         "league_ats_safe": true,
-        "bet_recommendation": "handicap_or_moneyline"
+        "bet_recommendation": "handicap_or_moneyline",
+        "ml_ev_per_10": 1.11,
+        "hcap_ev_per_10": 0.07,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$1.11/$10 is higher AND simpler"
       },
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782618394,
+        "o1": "Peristeri",
+        "o2": "Aris Thessaloniki",
+        "swapped": true,
+        "league": "Greece. A1",
+        "moneyline": {
+          "home": 1.465,
+          "away": 2.785,
+          "found": true
+        },
+        "spread": {
+          "line": -2.5,
+          "home_odd": 1.599,
+          "away_odd": 2.365,
+          "found": true
+        },
+        "total": {
+          "line": 166.5,
+          "over": 1.956,
+          "under": 1.885,
+          "found": true
+        },
+        "ht_total": {
+          "line": 80.5,
+          "over": 1.725,
+          "under": 1.715,
+          "found": true
+        }
       },
       "card_color": "green"
     },
@@ -3778,7 +3232,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 63.0,
           "league_ats_safe": true,
-          "bet_recommendation": "handicap_or_moneyline"
+          "bet_recommendation": "handicap_or_moneyline",
+          "ml_ev_per_10": 13.2,
+          "hcap_ev_per_10": 2.49,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$13.20/$10 is higher AND simpler"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -3795,7 +3253,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 53.6,
           "league_ats_safe": true,
-          "bet_recommendation": "handicap_or_moneyline"
+          "bet_recommendation": "handicap_or_moneyline",
+          "ml_ev_per_10": -0.19,
+          "hcap_ev_per_10": -0.14,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Both bet types -EV at current 22bet odds. Skip this game."
         },
         {
           "name": "Away +30% WR Edge + Rested",
@@ -3810,7 +3272,10 @@
           "league_roi_pct": 22.18,
           "league_bets": 275,
           "league_data_status": "verified",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -1.05,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         },
         {
           "name": "Mild Form Diff Gap 5-8 -> Better",
@@ -3825,7 +3290,10 @@
           "league_roi_pct": 20.79,
           "league_bets": 275,
           "league_data_status": "verified",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -1.15,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         }
       ],
       "top_signal": {
@@ -3843,14 +3311,42 @@
         "league_data_status": "verified",
         "league_ats_wr": 63.0,
         "league_ats_safe": true,
-        "bet_recommendation": "handicap_or_moneyline"
+        "bet_recommendation": "handicap_or_moneyline",
+        "ml_ev_per_10": 13.2,
+        "hcap_ev_per_10": 2.49,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$13.20/$10 is higher AND simpler"
       },
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782408588,
+        "o1": "La Laguna Tenerife",
+        "o2": "Bilbao",
+        "swapped": true,
+        "league": "Spain. Liga ACB",
+        "moneyline": {
+          "home": 3.06,
+          "away": 1.399,
+          "found": true
+        },
+        "spread": {
+          "line": 5.5,
+          "home_odd": 1.983,
+          "away_odd": 1.839,
+          "found": true
+        },
+        "total": {
+          "line": 177.0,
+          "over": 1.921,
+          "under": 1.911,
+          "found": true
+        },
+        "ht_total": {
+          "line": 91.5,
+          "over": 1.86,
+          "under": 1.88,
+          "found": true
+        }
       },
       "card_color": "green"
     },
@@ -4447,8 +3943,8 @@
         "abbr": "ATL",
         "score": 0,
         "wins": 18,
-        "losses": 11,
-        "season_pct": 0.6206896551724138,
+        "losses": 12,
+        "season_pct": 0.6,
         "rest": 6,
         "last_game": "2026-12-24",
         "r10_win_rate": 0.5,
@@ -4489,32 +3985,32 @@
       "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782734970,
-        "o1": "Atlanta Hawks",
-        "o2": "Charlotte Hornets",
-        "swapped": false,
+        "event_id": 782774439,
+        "o1": "Chicago Bulls",
+        "o2": "Detroit Pistons",
+        "swapped": true,
         "league": "NBA",
         "moneyline": {
-          "home": 1.34,
-          "away": 3.28,
+          "home": 1.675,
+          "away": 2.19,
           "found": true
         },
         "spread": {
-          "line": -5.5,
-          "home_odd": 1.645,
-          "away_odd": 2.17,
+          "line": 1.5,
+          "home_odd": 1.575,
+          "away_odd": 2.3,
           "found": true
         },
         "total": {
-          "line": 232.5,
-          "over": 1.91,
-          "under": 1.832,
+          "line": 227.5,
+          "over": 1.895,
+          "under": 1.85,
           "found": true
         },
         "ht_total": {
-          "line": 119.5,
-          "over": 1.864,
-          "under": 1.896,
+          "line": 112.5,
+          "over": 1.896,
+          "under": 1.865,
           "found": true
         }
       },
@@ -4534,9 +4030,9 @@
         "name": "Charlotte Hornets",
         "abbr": "CHA",
         "score": 0,
-        "wins": 11,
+        "wins": 12,
         "losses": 18,
-        "season_pct": 0.3793103448275862,
+        "season_pct": 0.4,
         "rest": 6,
         "last_game": "2026-12-24",
         "r10_win_rate": 0.6,
@@ -4577,32 +4073,32 @@
       "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782538931,
+        "event_id": 782764886,
         "o1": "Orlando Magic",
         "o2": "Toronto Raptors",
         "swapped": true,
         "league": "NBA",
         "moneyline": {
-          "home": 2.462,
-          "away": 1.587,
+          "home": 1.385,
+          "away": 3.016,
           "found": true
         },
         "spread": {
-          "line": 2.5,
-          "home_odd": 2.085,
-          "away_odd": 1.775,
+          "line": -4.5,
+          "home_odd": 1.64,
+          "away_odd": 2.175,
           "found": true
         },
         "total": {
-          "line": 216.0,
-          "over": 1.916,
-          "under": 1.936,
+          "line": 207.5,
+          "over": 1.9,
+          "under": 1.9,
           "found": true
         },
         "ht_total": {
-          "line": 109.5,
-          "over": 1.81,
-          "under": 1.92,
+          "line": 100.5,
+          "over": 1.83,
+          "under": 1.93,
           "found": true
         }
       },
@@ -4622,9 +4118,9 @@
         "name": "Indiana Pacers",
         "abbr": "IND",
         "score": 0,
-        "wins": 13,
+        "wins": 14,
         "losses": 17,
-        "season_pct": 0.43333333333333335,
+        "season_pct": 0.45161290322580644,
         "rest": 6,
         "last_game": "2026-12-24",
         "r10_win_rate": 0.7,
@@ -4672,10 +4168,7 @@
           "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 3.62,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$3.62/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Home Form Edge +5pts -> Bet Home",
@@ -4687,10 +4180,7 @@
           "note": "Home team avg +5pt better diff and positive form. Use for ATS/spread.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 3.23,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$3.23/$10"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -4702,10 +4192,7 @@
           "note": "Loosened S5: home 10g diff edge >2.5 AND home positive diff. High signal density during regular season.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 2.75,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.75/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Home Consistency Edge -> Home",
@@ -4717,10 +4204,7 @@
           "note": "Home 10g diff >+5 AND 5g diff >+5. Sustained dominance, not a fluke. Strong ATS signal.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 2.5,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.50/$10"
+          "bet_recommendation": "moneyline"
         },
         {
           "name": "Form Gap >8pts -> Bet In-Form Team",
@@ -4732,10 +4216,7 @@
           "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.25,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.25/$10"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -4747,10 +4228,7 @@
           "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 1.82,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$1.82/$10"
+          "bet_recommendation": "handicap"
         }
       ],
       "top_signal": {
@@ -4763,41 +4241,14 @@
         "note": "Mid-season (Dec-Mar): home diff +5 AND season win% lead >5%. Best new strategy \u2014 high WR + decent volume.",
         "realistic_edge": true,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "moneyline",
-        "ml_ev_per_10": 3.62,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$3.62/$10"
+        "bet_recommendation": "moneyline"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782538305,
-        "o1": "Utah Jazz",
-        "o2": "Indiana Pacers",
-        "swapped": true,
-        "league": "NBA",
-        "moneyline": {
-          "home": 1.72,
-          "away": 2.198,
-          "found": true
-        },
-        "spread": {
-          "line": -1.5,
-          "home_odd": 1.807,
-          "away_odd": 2.044,
-          "found": true
-        },
-        "total": {
-          "line": 232.0,
-          "over": 1.926,
-          "under": 1.926,
-          "found": true
-        },
-        "ht_total": {
-          "line": 115.5,
-          "over": 1.86,
-          "under": 1.86,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "green"
     },
@@ -4866,9 +4317,9 @@
           "realistic_edge": false,
           "league_data_status": "no_mapping",
           "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.91,
+          "ml_ev_per_10": 1.61,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.91/$10"
+          "best_bet_reason": "Team Wins EV +$1.61/$10"
         },
         {
           "name": "Mild Form Edge -> Home",
@@ -4881,9 +4332,9 @@
           "realistic_edge": true,
           "league_data_status": "no_mapping",
           "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 2.44,
+          "ml_ev_per_10": 1.19,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.44/$10"
+          "best_bet_reason": "Team Wins EV +$1.19/$10"
         },
         {
           "name": "Mild Form Diff Gap 5-8 -> Better",
@@ -4896,9 +4347,9 @@
           "realistic_edge": true,
           "league_data_status": "no_mapping",
           "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 0.26,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$0.26/$10"
+          "ml_ev_per_10": -0.77,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         }
       ],
       "top_signal": {
@@ -4912,38 +4363,38 @@
         "realistic_edge": false,
         "league_data_status": "no_mapping",
         "bet_recommendation": "handicap",
-        "ml_ev_per_10": 2.91,
+        "ml_ev_per_10": 1.61,
         "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$2.91/$10"
+        "best_bet_reason": "Team Wins EV +$1.61/$10"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782539397,
+        "event_id": 782774431,
         "o1": "Dallas Mavericks",
         "o2": "Phoenix Suns",
         "swapped": false,
         "league": "NBA",
         "moneyline": {
-          "home": 1.679,
-          "away": 2.269,
+          "home": 1.51,
+          "away": 2.565,
           "found": true
         },
         "spread": {
-          "line": -1.5,
-          "home_odd": 1.767,
-          "away_odd": 2.097,
+          "line": -3.5,
+          "home_odd": 1.66,
+          "away_odd": 2.144,
           "found": true
         },
         "total": {
-          "line": 220.5,
-          "over": 1.93,
-          "under": 1.93,
+          "line": 213.5,
+          "over": 1.88,
+          "under": 1.92,
           "found": true
         },
         "ht_total": {
-          "line": 111.5,
-          "over": 1.87,
-          "under": 1.85,
+          "line": 109.5,
+          "over": 1.93,
+          "under": 1.83,
           "found": true
         }
       },
@@ -5018,20 +4469,20 @@
         },
         "spread": {
           "line": -8.5,
-          "home_odd": 1.849,
-          "away_odd": 1.992,
+          "home_odd": 1.848,
+          "away_odd": 1.993,
           "found": true
         },
         "total": {
-          "line": 222.0,
-          "over": 1.926,
-          "under": 1.926,
+          "line": 222.5,
+          "over": 1.93,
+          "under": 1.93,
           "found": true
         },
         "ht_total": {
           "line": 106.5,
-          "over": 1.88,
-          "under": 1.84,
+          "over": 1.87,
+          "under": 1.85,
           "found": true
         }
       },
@@ -5178,17 +4629,17 @@
         "wins": 17,
         "losses": 14,
         "season_pct": 0.5483870967741935,
-        "rest": 6,
-        "last_game": "2026-12-24",
+        "rest": 4,
+        "last_game": "2026-12-26",
         "r10_win_rate": 0.3,
-        "r10_diff": -6.5,
+        "r10_diff": -6.6,
         "r5_win_rate": 0.4,
-        "r5_diff": -2.0,
-        "r3_win_rate": 0.333,
-        "r20_win_rate": 0.5,
-        "r20_diff": 0.25,
-        "games_last_5d": 0,
-        "games_last_7d": 1,
+        "r5_diff": -2.2,
+        "r3_win_rate": 0.0,
+        "r20_win_rate": 0.45,
+        "r20_diff": -0.75,
+        "games_last_5d": 1,
+        "games_last_7d": 2,
         "games_used": 10,
         "date_utc": "2026-12-30T03:00Z"
       },
@@ -5226,9 +4677,9 @@
           "realistic_edge": false,
           "league_data_status": "no_mapping",
           "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.62,
+          "ml_ev_per_10": 3.67,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.62/$10"
+          "best_bet_reason": "Team Wins EV +$3.67/$10"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -5241,9 +4692,24 @@
           "realistic_edge": false,
           "league_data_status": "no_mapping",
           "bet_recommendation": "handicap",
-          "ml_ev_per_10": 2.17,
+          "ml_ev_per_10": 3.19,
           "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$2.17/$10"
+          "best_bet_reason": "Team Wins EV +$3.19/$10"
+        },
+        {
+          "name": "Cold 3-Game Home Streak -> Fade Home",
+          "win_rate": 61.8,
+          "roi_pct": 17.9,
+          "bets_yr": 82,
+          "confidence": "medium",
+          "bet": "away",
+          "note": "Home lost 2+ of last 3 AND away team is winning (10g WR >50%). Bet the team riding momentum.",
+          "realistic_edge": true,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 1.87,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$1.87/$10"
         }
       ],
       "top_signal": {
@@ -5257,38 +4723,38 @@
         "realistic_edge": false,
         "league_data_status": "no_mapping",
         "bet_recommendation": "handicap",
-        "ml_ev_per_10": 2.62,
+        "ml_ev_per_10": 3.67,
         "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$2.62/$10"
+        "best_bet_reason": "Team Wins EV +$3.67/$10"
       },
       "odds_22bet": {
         "found": true,
-        "event_id": 782538625,
+        "event_id": 782756989,
         "o1": "Brooklyn Nets",
         "o2": "New Orleans Pelicans",
         "swapped": true,
         "league": "NBA",
         "moneyline": {
-          "home": 2.118,
-          "away": 1.772,
+          "home": 1.88,
+          "away": 1.92,
           "found": true
         },
         "spread": {
-          "line": 1.5,
-          "home_odd": 1.983,
-          "away_odd": 1.88,
+          "line": -1.5,
+          "home_odd": 1.984,
+          "away_odd": 1.768,
           "found": true
         },
         "total": {
-          "line": 222.0,
-          "over": 1.916,
-          "under": 1.936,
+          "line": 220.5,
+          "over": 1.856,
+          "under": 1.848,
           "found": true
         },
         "ht_total": {
-          "line": 112.5,
-          "over": 1.87,
-          "under": 1.85,
+          "line": 110.5,
+          "over": 1.965,
+          "under": 1.75,
           "found": true
         }
       },
@@ -5350,11 +4816,35 @@
       "signals": [],
       "top_signal": null,
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782774432,
+        "o1": "Philadelphia 76ers (cyber)",
+        "o2": "Boston Celtics (cyber)",
+        "swapped": true,
+        "league": "NBA 2K27. Cyber League",
+        "moneyline": {
+          "home": 4.88,
+          "away": 1.104,
+          "found": true
+        },
+        "spread": {
+          "line": 6.5,
+          "home_odd": 3.24,
+          "away_odd": 1.285,
+          "found": true
+        },
+        "total": {
+          "line": 211.5,
+          "over": 1.9,
+          "under": 1.9,
+          "found": true
+        },
+        "ht_total": {
+          "line": 111.5,
+          "over": 1.92,
+          "under": 1.88,
+          "found": true
+        }
       },
       "card_color": "grey"
     },
@@ -5422,10 +4912,7 @@
           "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
           "realistic_edge": false,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "handicap",
-          "ml_ev_per_10": 3.27,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$3.27/$10"
+          "bet_recommendation": "handicap"
         },
         {
           "name": "Elite vs Elite -> Home (HCA)",
@@ -5437,10 +4924,7 @@
           "note": "Both teams >60% 10g WR. Home court advantage dominates. Reliable when two top-tier teams meet.",
           "realistic_edge": true,
           "league_data_status": "no_mapping",
-          "bet_recommendation": "moneyline",
-          "ml_ev_per_10": 1.68,
-          "best_bet_type": "team_wins",
-          "best_bet_reason": "Team Wins EV +$1.68/$10"
+          "bet_recommendation": "moneyline"
         }
       ],
       "top_signal": {
@@ -5453,41 +4937,14 @@
         "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
         "realistic_edge": false,
         "league_data_status": "no_mapping",
-        "bet_recommendation": "handicap",
-        "ml_ev_per_10": 3.27,
-        "best_bet_type": "team_wins",
-        "best_bet_reason": "Team Wins EV +$3.27/$10"
+        "bet_recommendation": "handicap"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782745637,
-        "o1": "Golden State Warriors (cyber)",
-        "o2": "Houston Rockets (cyber)",
-        "swapped": false,
-        "league": "NBA 2K26. Cyber League",
-        "moneyline": {
-          "home": 1.94,
-          "away": 1.864,
-          "found": true
-        },
-        "spread": {
-          "line": 1.5,
-          "home_odd": 1.925,
-          "away_odd": 1.875,
-          "found": true
-        },
-        "total": {
-          "line": 233.5,
-          "over": 1.9,
-          "under": 1.9,
-          "found": true
-        },
-        "ht_total": {
-          "line": 118.5,
-          "over": 1.885,
-          "under": 1.915,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "green"
     },
@@ -5920,35 +5377,11 @@
         "bet_recommendation": "handicap_or_moneyline"
       },
       "odds_22bet": {
-        "found": true,
-        "event_id": 782735894,
-        "o1": "Barcelona (cyber)",
-        "o2": "Bayern Munich (cyber)",
-        "swapped": true,
-        "league": "NBA 2K26. Cyber Euro League",
-        "moneyline": {
-          "home": null,
-          "away": null,
-          "found": false
-        },
-        "spread": {
-          "line": null,
-          "home_odd": null,
-          "away_odd": null,
-          "found": false
-        },
-        "total": {
-          "line": null,
-          "over": null,
-          "under": null,
-          "found": false
-        },
-        "ht_total": {
-          "line": null,
-          "over": null,
-          "under": null,
-          "found": false
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "green"
     },
@@ -6021,7 +5454,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 53.2,
           "league_ats_safe": true,
-          "bet_recommendation": "handicap_or_moneyline"
+          "bet_recommendation": "handicap_or_moneyline",
+          "ml_ev_per_10": 0.8,
+          "hcap_ev_per_10": -1.49,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$0.80/$10 is higher AND simpler"
         },
         {
           "name": "Dominant Away vs Losing Home",
@@ -6038,7 +5475,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 45.1,
           "league_ats_safe": false,
-          "bet_recommendation": "moneyline_only"
+          "bet_recommendation": "moneyline_only",
+          "ml_ev_per_10": 0.34,
+          "hcap_ev_per_10": -2.79,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$0.34/$10 is higher AND simpler"
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -6055,7 +5496,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 53.6,
           "league_ats_safe": true,
-          "bet_recommendation": "handicap_or_moneyline"
+          "bet_recommendation": "handicap_or_moneyline",
+          "ml_ev_per_10": 0.27,
+          "hcap_ev_per_10": -1.43,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$0.27/$10 is higher AND simpler"
         },
         {
           "name": "Away +30% WR Edge + Rested",
@@ -6070,7 +5515,10 @@
           "league_roi_pct": 22.18,
           "league_bets": 275,
           "league_data_status": "verified",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -0.62,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         },
         {
           "name": "Elite Away Rested vs Weak Home",
@@ -6085,7 +5533,10 @@
           "league_roi_pct": 18.13,
           "league_bets": 181,
           "league_data_status": "verified",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -0.93,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         }
       ],
       "top_signal": {
@@ -6103,14 +5554,42 @@
         "league_data_status": "verified",
         "league_ats_wr": 53.2,
         "league_ats_safe": true,
-        "bet_recommendation": "handicap_or_moneyline"
+        "bet_recommendation": "handicap_or_moneyline",
+        "ml_ev_per_10": 0.8,
+        "hcap_ev_per_10": -1.49,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$0.80/$10 is higher AND simpler"
       },
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782618394,
+        "o1": "Peristeri",
+        "o2": "Aris Thessaloniki",
+        "swapped": false,
+        "league": "Greece. A1",
+        "moneyline": {
+          "home": 2.785,
+          "away": 1.465,
+          "found": true
+        },
+        "spread": {
+          "line": 2.5,
+          "home_odd": 2.365,
+          "away_odd": 1.599,
+          "found": true
+        },
+        "total": {
+          "line": 166.5,
+          "over": 1.956,
+          "under": 1.885,
+          "found": true
+        },
+        "ht_total": {
+          "line": 80.5,
+          "over": 1.725,
+          "under": 1.715,
+          "found": true
+        }
       },
       "card_color": "green"
     },
@@ -6450,7 +5929,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 49.2,
           "league_ats_safe": false,
-          "bet_recommendation": "moneyline_only"
+          "bet_recommendation": "moneyline_only",
+          "ml_ev_per_10": -2.89,
+          "hcap_ev_per_10": -3.55,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Both bet types -EV at current 22bet odds. Skip this game."
         },
         {
           "name": "Dominant Away vs Losing Home",
@@ -6467,7 +5950,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 31.4,
           "league_ats_safe": false,
-          "bet_recommendation": "moneyline_only"
+          "bet_recommendation": "moneyline_only",
+          "ml_ev_per_10": -4.3,
+          "hcap_ev_per_10": -5.89,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Both bet types -EV at current 22bet odds. Skip this game."
         },
         {
           "name": "Win-Rate Gap >25% -> Bet Favourite",
@@ -6484,7 +5971,11 @@
           "league_data_status": "verified",
           "league_ats_wr": 50.5,
           "league_ats_safe": false,
-          "bet_recommendation": "moneyline_only"
+          "bet_recommendation": "moneyline_only",
+          "ml_ev_per_10": -3.23,
+          "hcap_ev_per_10": -3.38,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Both bet types -EV at current 22bet odds. Skip this game."
         },
         {
           "name": "Away +30% WR Edge + Rested",
@@ -6499,7 +5990,10 @@
           "league_roi_pct": 1.45,
           "league_bets": 382,
           "league_data_status": "verified",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -4.42,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         },
         {
           "name": "Elite Away Rested vs Weak Home",
@@ -6514,7 +6008,10 @@
           "league_roi_pct": 1.73,
           "league_bets": 274,
           "league_data_status": "verified",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -4.41,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         },
         {
           "name": "Cold 3-Game Home Streak -> Fade Home",
@@ -6529,7 +6026,10 @@
           "league_roi_pct": 6.68,
           "league_bets": 170,
           "league_data_status": "verified",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -4.13,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         },
         {
           "name": "Hot Away 5g + Rest -> Away",
@@ -6544,7 +6044,10 @@
           "league_roi_pct": -3.9,
           "league_bets": 298,
           "league_data_status": "verified",
-          "bet_recommendation": "moneyline"
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": -4.71,
+          "best_bet_type": "skip",
+          "best_bet_reason": "Team Wins -EV; skip"
         }
       ],
       "top_signal": {
@@ -6562,14 +6065,42 @@
         "league_data_status": "verified",
         "league_ats_wr": 49.2,
         "league_ats_safe": false,
-        "bet_recommendation": "moneyline_only"
+        "bet_recommendation": "moneyline_only",
+        "ml_ev_per_10": -2.89,
+        "hcap_ev_per_10": -3.55,
+        "best_bet_type": "skip",
+        "best_bet_reason": "Both bet types -EV at current 22bet odds. Skip this game."
       },
       "odds_22bet": {
-        "found": false,
-        "moneyline": {},
-        "spread": {},
-        "total": {},
-        "ht_total": {}
+        "found": true,
+        "event_id": 782775176,
+        "o1": "Paris (cyber)",
+        "o2": "ASVEL Lyon-Villeurbanne (cyber)",
+        "swapped": true,
+        "league": "NBA 2K26. Cyber Euro League",
+        "moneyline": {
+          "home": 6.37,
+          "away": 1.05,
+          "found": true
+        },
+        "spread": {
+          "line": 8.5,
+          "home_odd": 3.085,
+          "away_odd": 1.31,
+          "found": true
+        },
+        "total": {
+          "line": 139.5,
+          "over": 1.912,
+          "under": 1.888,
+          "found": true
+        },
+        "ht_total": {
+          "line": 76.5,
+          "over": 1.97,
+          "under": 1.835,
+          "found": true
+        }
       },
       "card_color": "green"
     },
@@ -6978,35 +6509,11 @@
       "signals": [],
       "top_signal": null,
       "odds_22bet": {
-        "found": true,
-        "event_id": 782744926,
-        "o1": "Baskonia (cyber)",
-        "o2": "Olimpia Milano (cyber)",
-        "swapped": false,
-        "league": "NBA 2K26. Cyber Euro League",
-        "moneyline": {
-          "home": 1.8,
-          "away": 2.01,
-          "found": true
-        },
-        "spread": {
-          "line": -1.5,
-          "home_odd": 1.888,
-          "away_odd": 1.915,
-          "found": true
-        },
-        "total": {
-          "line": 150.5,
-          "over": 1.845,
-          "under": 1.96,
-          "found": true
-        },
-        "ht_total": {
-          "line": 76.5,
-          "over": 1.88,
-          "under": 1.92,
-          "found": true
-        }
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
       },
       "card_color": "grey"
     },
@@ -7120,145 +6627,544 @@
       "card_color": "amber"
     },
     {
-      "id": "401910188",
-      "name": "Charlotte Hornets at Atlanta Hawks",
-      "date_utc": "2026-12-26T20:30Z",
-      "state": "in",
-      "status_name": "STATUS_HALFTIME",
+      "id": "401910220",
+      "name": "New Orleans Pelicans at Detroit Pistons",
+      "date_utc": "2026-12-31T00:00Z",
+      "state": "pre",
+      "status_name": "STATUS_SCHEDULED",
       "clock": "0.0",
-      "period": 2,
+      "period": 0,
       "league": "NBA",
       "home": {
-        "id": "1",
-        "name": "Atlanta Hawks",
-        "abbr": "ATL",
-        "score": 66,
-        "wins": 18,
-        "losses": 11,
-        "season_pct": 0.6206896551724138,
-        "rest": 2,
+        "id": "8",
+        "name": "Detroit Pistons",
+        "abbr": "DET",
+        "score": 0,
+        "wins": 17,
+        "losses": 13,
+        "season_pct": 0.5666666666666667,
+        "rest": 7,
         "last_game": "2026-12-24",
-        "r10_win_rate": 0.5,
-        "r10_diff": 0.3,
-        "r5_win_rate": 0.6,
-        "r5_diff": 2.8,
-        "r3_win_rate": 0.667,
-        "r20_win_rate": 0.65,
-        "r20_diff": 2.8,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
+        "r10_win_rate": 0.4,
+        "r10_diff": -2.8,
+        "r5_win_rate": 0.4,
+        "r5_diff": -4.6,
+        "r3_win_rate": 0.333,
+        "r20_win_rate": 0.5,
+        "r20_diff": 0.35,
+        "games_last_5d": 0,
+        "games_last_7d": 1,
         "games_used": 10,
-        "date_utc": "2026-12-26T20:30Z"
+        "date_utc": "2026-12-31T00:00Z"
       },
       "away": {
-        "id": "30",
-        "name": "Charlotte Hornets",
-        "abbr": "CHA",
-        "score": 62,
-        "wins": 11,
-        "losses": 18,
-        "season_pct": 0.3793103448275862,
-        "rest": 2,
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "abbr": "NO",
+        "score": 0,
+        "wins": 8,
+        "losses": 24,
+        "season_pct": 0.25,
+        "rest": 7,
         "last_game": "2026-12-24",
-        "r10_win_rate": 0.6,
-        "r10_diff": 4.4,
-        "r5_win_rate": 0.8,
-        "r5_diff": 10.0,
+        "r10_win_rate": 0.1,
+        "r10_diff": -5.5,
+        "r5_win_rate": 0.0,
+        "r5_diff": -9.4,
+        "r3_win_rate": 0.0,
+        "r20_win_rate": 0.2,
+        "r20_diff": -5.65,
+        "games_last_5d": 0,
+        "games_last_7d": 1,
+        "games_used": 10,
+        "date_utc": "2026-12-31T00:00Z"
+      },
+      "signals": [
+        {
+          "name": "Win-Rate Gap >25% -> Bet Favourite",
+          "win_rate": 68.7,
+          "roi_pct": 31.2,
+          "bets_yr": 479,
+          "confidence": "medium",
+          "bet": "home",
+          "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
+          "realistic_edge": false,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 1.51,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$1.51/$10"
+        }
+      ],
+      "top_signal": {
+        "name": "Win-Rate Gap >25% -> Bet Favourite",
+        "win_rate": 68.7,
+        "roi_pct": 31.2,
+        "bets_yr": 479,
+        "confidence": "medium",
+        "bet": "home",
+        "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
+        "realistic_edge": false,
+        "league_data_status": "no_mapping",
+        "bet_recommendation": "handicap",
+        "ml_ev_per_10": 1.51,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$1.51/$10"
+      },
+      "odds_22bet": {
+        "found": true,
+        "event_id": 782774439,
+        "o1": "Chicago Bulls",
+        "o2": "Detroit Pistons",
+        "swapped": true,
+        "league": "NBA",
+        "moneyline": {
+          "home": 1.675,
+          "away": 2.19,
+          "found": true
+        },
+        "spread": {
+          "line": 1.5,
+          "home_odd": 1.575,
+          "away_odd": 2.3,
+          "found": true
+        },
+        "total": {
+          "line": 227.5,
+          "over": 1.895,
+          "under": 1.85,
+          "found": true
+        },
+        "ht_total": {
+          "line": 112.5,
+          "over": 1.896,
+          "under": 1.865,
+          "found": true
+        }
+      },
+      "card_color": "amber"
+    },
+    {
+      "id": "401910221",
+      "name": "Washington Wizards at Toronto Raptors",
+      "date_utc": "2026-12-31T00:30Z",
+      "state": "pre",
+      "status_name": "STATUS_SCHEDULED",
+      "clock": "0.0",
+      "period": 0,
+      "league": "NBA",
+      "home": {
+        "id": "28",
+        "name": "Toronto Raptors",
+        "abbr": "TOR",
+        "score": 0,
+        "wins": 12,
+        "losses": 18,
+        "season_pct": 0.4,
+        "rest": 7,
+        "last_game": "2026-12-24",
+        "r10_win_rate": 0.4,
+        "r10_diff": -6.3,
+        "r5_win_rate": 0.4,
+        "r5_diff": -10.4,
+        "r3_win_rate": 0.333,
+        "r20_win_rate": 0.35,
+        "r20_diff": -3.3,
+        "games_last_5d": 0,
+        "games_last_7d": 1,
+        "games_used": 10,
+        "date_utc": "2026-12-31T00:30Z"
+      },
+      "away": {
+        "id": "27",
+        "name": "Washington Wizards",
+        "abbr": "WSH",
+        "score": 0,
+        "wins": 12,
+        "losses": 20,
+        "season_pct": 0.375,
+        "rest": 5,
+        "last_game": "2026-12-26",
+        "r10_win_rate": 0.5,
+        "r10_diff": -3.4,
+        "r5_win_rate": 0.6,
+        "r5_diff": 0.8,
         "r3_win_rate": 0.667,
         "r20_win_rate": 0.4,
-        "r20_diff": -0.6,
-        "games_last_5d": 2,
-        "games_last_7d": 4,
+        "r20_diff": -5.5,
+        "games_last_5d": 1,
+        "games_last_7d": 2,
         "games_used": 10,
-        "date_utc": "2026-12-26T20:30Z"
+        "date_utc": "2026-12-31T00:30Z"
       },
       "signals": [],
       "top_signal": null,
       "odds_22bet": {
         "found": true,
-        "event_id": 782734970,
-        "o1": "Atlanta Hawks",
-        "o2": "Charlotte Hornets",
-        "swapped": false,
+        "event_id": 782764886,
+        "o1": "Orlando Magic",
+        "o2": "Toronto Raptors",
+        "swapped": true,
         "league": "NBA",
         "moneyline": {
-          "home": 1.34,
-          "away": 3.28,
+          "home": 1.385,
+          "away": 3.016,
           "found": true
         },
         "spread": {
-          "line": -5.5,
-          "home_odd": 1.645,
-          "away_odd": 2.17,
+          "line": -4.5,
+          "home_odd": 1.64,
+          "away_odd": 2.175,
           "found": true
         },
         "total": {
-          "line": 232.5,
-          "over": 1.91,
-          "under": 1.832,
+          "line": 207.5,
+          "over": 1.9,
+          "under": 1.9,
           "found": true
         },
         "ht_total": {
-          "line": 119.5,
-          "over": 1.864,
-          "under": 1.896,
+          "line": 100.5,
+          "over": 1.83,
+          "under": 1.93,
           "found": true
         }
       },
       "card_color": "grey"
     },
     {
-      "id": "401910187",
-      "name": "Portland Trail Blazers at Washington Wizards",
-      "date_utc": "2026-12-26T18:00Z",
-      "state": "post",
-      "status_name": "STATUS_FINAL",
-      "clock": "12:00",
-      "period": 4,
+      "id": "401910222",
+      "name": "Boston Celtics at Chicago Bulls",
+      "date_utc": "2026-12-31T01:00Z",
+      "state": "pre",
+      "status_name": "STATUS_SCHEDULED",
+      "clock": "0.0",
+      "period": 0,
       "league": "NBA",
       "home": {
-        "id": "27",
-        "name": "Washington Wizards",
-        "abbr": "WSH",
-        "score": 123,
-        "wins": 12,
-        "losses": 20,
-        "season_pct": 0.375,
-        "rest": 2,
+        "id": "4",
+        "name": "Chicago Bulls",
+        "abbr": "CHI",
+        "score": 0,
+        "wins": 13,
+        "losses": 17,
+        "season_pct": 0.43333333333333335,
+        "rest": 7,
         "last_game": "2026-12-24",
-        "r10_win_rate": 0.4,
-        "r10_diff": -4.8,
-        "r5_win_rate": 0.4,
-        "r5_diff": -2.2,
+        "r10_win_rate": 0.5,
+        "r10_diff": 1.4,
+        "r5_win_rate": 0.6,
+        "r5_diff": 9.0,
         "r3_win_rate": 0.333,
-        "r20_win_rate": 0.35,
-        "r20_diff": -6.65,
-        "games_last_5d": 2,
-        "games_last_7d": 4,
+        "r20_win_rate": 0.6,
+        "r20_diff": 3.25,
+        "games_last_5d": 0,
+        "games_last_7d": 1,
         "games_used": 10,
-        "date_utc": "2026-12-26T18:00Z"
+        "date_utc": "2026-12-31T01:00Z"
       },
       "away": {
-        "id": "22",
-        "name": "Portland Trail Blazers",
-        "abbr": "POR",
-        "score": 113,
-        "wins": 17,
-        "losses": 14,
-        "season_pct": 0.5483870967741935,
-        "rest": 2,
-        "last_game": "2026-12-24",
-        "r10_win_rate": 0.3,
-        "r10_diff": -6.5,
-        "r5_win_rate": 0.4,
-        "r5_diff": -2.0,
-        "r3_win_rate": 0.333,
-        "r20_win_rate": 0.5,
-        "r20_diff": 0.25,
-        "games_last_5d": 2,
-        "games_last_7d": 3,
+        "id": "2",
+        "name": "Boston Celtics",
+        "abbr": "BOS",
+        "score": 0,
+        "wins": 23,
+        "losses": 8,
+        "season_pct": 0.7419354838709677,
+        "rest": 6,
+        "last_game": "2026-12-25",
+        "r10_win_rate": 1.0,
+        "r10_diff": 15.1,
+        "r5_win_rate": 1.0,
+        "r5_diff": 14.4,
+        "r3_win_rate": 1.0,
+        "r20_win_rate": 0.7,
+        "r20_diff": 9.75,
+        "games_last_5d": 0,
+        "games_last_7d": 2,
         "games_used": 10,
-        "date_utc": "2026-12-26T18:00Z"
+        "date_utc": "2026-12-31T01:00Z"
+      },
+      "signals": [
+        {
+          "name": "Form Gap >8pts -> Bet In-Form Team",
+          "win_rate": 71.2,
+          "roi_pct": 36.0,
+          "bets_yr": 437,
+          "confidence": "high",
+          "bet": "away",
+          "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
+          "realistic_edge": false,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 1.93,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$1.93/$10"
+        },
+        {
+          "name": "Win-Rate Gap >25% -> Bet Favourite",
+          "win_rate": 68.7,
+          "roi_pct": 31.2,
+          "bets_yr": 479,
+          "confidence": "medium",
+          "bet": "away",
+          "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
+          "realistic_edge": false,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "handicap",
+          "ml_ev_per_10": 1.51,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$1.51/$10"
+        },
+        {
+          "name": "Away +30% WR Edge + Rested",
+          "win_rate": 64.1,
+          "roi_pct": 22.4,
+          "bets_yr": 81,
+          "confidence": "medium",
+          "bet": "away",
+          "note": "Away WR beats home by 30%+ and away team is rested (2+ days).",
+          "realistic_edge": true,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 0.74,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$0.74/$10"
+        }
+      ],
+      "top_signal": {
+        "name": "Form Gap >8pts -> Bet In-Form Team",
+        "win_rate": 71.2,
+        "roi_pct": 36.0,
+        "bets_yr": 437,
+        "confidence": "high",
+        "bet": "away",
+        "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
+        "realistic_edge": false,
+        "league_data_status": "no_mapping",
+        "bet_recommendation": "handicap",
+        "ml_ev_per_10": 1.93,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$1.93/$10"
+      },
+      "odds_22bet": {
+        "found": true,
+        "event_id": 782774439,
+        "o1": "Chicago Bulls",
+        "o2": "Detroit Pistons",
+        "swapped": false,
+        "league": "NBA",
+        "moneyline": {
+          "home": 2.19,
+          "away": 1.675,
+          "found": true
+        },
+        "spread": {
+          "line": -1.5,
+          "home_odd": 2.3,
+          "away_odd": 1.575,
+          "found": true
+        },
+        "total": {
+          "line": 227.5,
+          "over": 1.895,
+          "under": 1.85,
+          "found": true
+        },
+        "ht_total": {
+          "line": 112.5,
+          "over": 1.896,
+          "under": 1.865,
+          "found": true
+        }
+      },
+      "card_color": "green"
+    },
+    {
+      "id": "401910223",
+      "name": "Philadelphia 76ers at Phoenix Suns",
+      "date_utc": "2026-12-31T02:00Z",
+      "state": "pre",
+      "status_name": "STATUS_SCHEDULED",
+      "clock": "0.0",
+      "period": 0,
+      "league": "NBA",
+      "home": {
+        "id": "21",
+        "name": "Phoenix Suns",
+        "abbr": "PHX",
+        "score": 0,
+        "wins": 15,
+        "losses": 15,
+        "season_pct": 0.5,
+        "rest": 7,
+        "last_game": "2026-12-24",
+        "r10_win_rate": 0.6,
+        "r10_diff": -0.5,
+        "r5_win_rate": 0.8,
+        "r5_diff": 0.8,
+        "r3_win_rate": 0.667,
+        "r20_win_rate": 0.55,
+        "r20_diff": 0.3,
+        "games_last_5d": 0,
+        "games_last_7d": 1,
+        "games_used": 10,
+        "date_utc": "2026-12-31T02:00Z"
+      },
+      "away": {
+        "id": "20",
+        "name": "Philadelphia 76ers",
+        "abbr": "PHI",
+        "score": 0,
+        "wins": 20,
+        "losses": 11,
+        "season_pct": 0.6451612903225806,
+        "rest": 6,
+        "last_game": "2026-12-25",
+        "r10_win_rate": 0.4,
+        "r10_diff": -6.7,
+        "r5_win_rate": 0.4,
+        "r5_diff": -9.0,
+        "r3_win_rate": 0.333,
+        "r20_win_rate": 0.55,
+        "r20_diff": -3.75,
+        "games_last_5d": 0,
+        "games_last_7d": 2,
+        "games_used": 10,
+        "date_utc": "2026-12-31T02:00Z"
+      },
+      "signals": [
+        {
+          "name": "Triple-Edge Home (Rest+WR+Diff)",
+          "win_rate": 75.8,
+          "roi_pct": 44.7,
+          "bets_yr": 108,
+          "confidence": "high",
+          "bet": "home",
+          "note": "Home leads on rest, 10-game win rate AND point diff. Strong ATS signal even when priced as -200 favourite.",
+          "realistic_edge": true,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 9.44,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$9.44/$10"
+        },
+        {
+          "name": "Mild Form Diff Gap 5-8 -> Better",
+          "win_rate": 61.1,
+          "roi_pct": 16.6,
+          "bets_yr": 232,
+          "confidence": "medium",
+          "bet": "home",
+          "note": "Diff edge between 5 and 8 pts. Bridge between S5 and S11 for medium-strength signals.",
+          "realistic_edge": true,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "moneyline",
+          "ml_ev_per_10": 5.67,
+          "best_bet_type": "team_wins",
+          "best_bet_reason": "Team Wins EV +$5.67/$10"
+        }
+      ],
+      "top_signal": {
+        "name": "Triple-Edge Home (Rest+WR+Diff)",
+        "win_rate": 75.8,
+        "roi_pct": 44.7,
+        "bets_yr": 108,
+        "confidence": "high",
+        "bet": "home",
+        "note": "Home leads on rest, 10-game win rate AND point diff. Strong ATS signal even when priced as -200 favourite.",
+        "realistic_edge": true,
+        "league_data_status": "no_mapping",
+        "bet_recommendation": "moneyline",
+        "ml_ev_per_10": 9.44,
+        "best_bet_type": "team_wins",
+        "best_bet_reason": "Team Wins EV +$9.44/$10"
+      },
+      "odds_22bet": {
+        "found": true,
+        "event_id": 782774431,
+        "o1": "Dallas Mavericks",
+        "o2": "Phoenix Suns",
+        "swapped": true,
+        "league": "NBA",
+        "moneyline": {
+          "home": 2.565,
+          "away": 1.51,
+          "found": true
+        },
+        "spread": {
+          "line": 3.5,
+          "home_odd": 2.144,
+          "away_odd": 1.66,
+          "found": true
+        },
+        "total": {
+          "line": 213.5,
+          "over": 1.88,
+          "under": 1.92,
+          "found": true
+        },
+        "ht_total": {
+          "line": 109.5,
+          "over": 1.93,
+          "under": 1.83,
+          "found": true
+        }
+      },
+      "card_color": "green"
+    },
+    {
+      "id": "401910224",
+      "name": "New York Knicks at Utah Jazz",
+      "date_utc": "2026-12-31T02:00Z",
+      "state": "pre",
+      "status_name": "STATUS_SCHEDULED",
+      "clock": "0.0",
+      "period": 0,
+      "league": "NBA",
+      "home": {
+        "id": "26",
+        "name": "Utah Jazz",
+        "abbr": "UTAH",
+        "score": 0,
+        "wins": 8,
+        "losses": 24,
+        "season_pct": 0.25,
+        "rest": 7,
+        "last_game": "2026-12-24",
+        "r10_win_rate": 0.4,
+        "r10_diff": -3.6,
+        "r5_win_rate": 0.2,
+        "r5_diff": -9.0,
+        "r3_win_rate": 0.333,
+        "r20_win_rate": 0.35,
+        "r20_diff": -3.1,
+        "games_last_5d": 0,
+        "games_last_7d": 1,
+        "games_used": 10,
+        "date_utc": "2026-12-31T02:00Z"
+      },
+      "away": {
+        "id": "18",
+        "name": "New York Knicks",
+        "abbr": "NY",
+        "score": 0,
+        "wins": 15,
+        "losses": 16,
+        "season_pct": 0.4838709677419355,
+        "rest": 6,
+        "last_game": "2026-12-25",
+        "r10_win_rate": 0.3,
+        "r10_diff": -2.7,
+        "r5_win_rate": 0.2,
+        "r5_diff": -4.8,
+        "r3_win_rate": 0.0,
+        "r20_win_rate": 0.45,
+        "r20_diff": -0.95,
+        "games_last_5d": 0,
+        "games_last_7d": 2,
+        "games_used": 10,
+        "date_utc": "2026-12-31T02:00Z"
       },
       "signals": [],
       "top_signal": null,
@@ -7270,12 +7176,136 @@
         "ht_total": {}
       },
       "card_color": "grey"
+    },
+    {
+      "id": "401910225",
+      "name": "Houston Rockets at Golden State Warriors",
+      "date_utc": "2026-12-31T03:00Z",
+      "state": "pre",
+      "status_name": "STATUS_SCHEDULED",
+      "clock": "0.0",
+      "period": 0,
+      "league": "NBA",
+      "home": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "abbr": "GS",
+        "score": 0,
+        "wins": 15,
+        "losses": 16,
+        "season_pct": 0.4838709677419355,
+        "rest": 5,
+        "last_game": "2026-12-26",
+        "r10_win_rate": 0.4,
+        "r10_diff": -0.4,
+        "r5_win_rate": 0.2,
+        "r5_diff": -2.2,
+        "r3_win_rate": 0.0,
+        "r20_win_rate": 0.35,
+        "r20_diff": -6.2,
+        "games_last_5d": 1,
+        "games_last_7d": 2,
+        "games_used": 10,
+        "date_utc": "2026-12-31T03:00Z"
+      },
+      "away": {
+        "id": "10",
+        "name": "Houston Rockets",
+        "abbr": "HOU",
+        "score": 0,
+        "wins": 22,
+        "losses": 8,
+        "season_pct": 0.7333333333333333,
+        "rest": 7,
+        "last_game": "2026-12-24",
+        "r10_win_rate": 0.7,
+        "r10_diff": 8.4,
+        "r5_win_rate": 0.6,
+        "r5_diff": 11.4,
+        "r3_win_rate": 0.667,
+        "r20_win_rate": 0.75,
+        "r20_diff": 9.3,
+        "games_last_5d": 0,
+        "games_last_7d": 1,
+        "games_used": 10,
+        "date_utc": "2026-12-31T03:00Z"
+      },
+      "signals": [
+        {
+          "name": "Form Gap >8pts -> Bet In-Form Team",
+          "win_rate": 71.2,
+          "roi_pct": 36.0,
+          "bets_yr": 437,
+          "confidence": "high",
+          "bet": "away",
+          "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
+          "realistic_edge": false,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "handicap"
+        },
+        {
+          "name": "Win-Rate Gap >25% -> Bet Favourite",
+          "win_rate": 68.7,
+          "roi_pct": 31.2,
+          "bets_yr": 479,
+          "confidence": "medium",
+          "bet": "away",
+          "note": "10-game win-rate gap >25%. Note: likely priced as favourite.",
+          "realistic_edge": false,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "handicap"
+        },
+        {
+          "name": "Elite Away Rested vs Weak Home",
+          "win_rate": 63.3,
+          "roi_pct": 20.9,
+          "bets_yr": 56,
+          "confidence": "medium",
+          "bet": "away",
+          "note": "Away WR >62%, home WR <45%, away rested 2+ days. Away team may still be underdog \u2014 check the line.",
+          "realistic_edge": true,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "moneyline"
+        },
+        {
+          "name": "Cold 3-Game Home Streak -> Fade Home",
+          "win_rate": 61.8,
+          "roi_pct": 17.9,
+          "bets_yr": 82,
+          "confidence": "medium",
+          "bet": "away",
+          "note": "Home lost 2+ of last 3 AND away team is winning (10g WR >50%). Bet the team riding momentum.",
+          "realistic_edge": true,
+          "league_data_status": "no_mapping",
+          "bet_recommendation": "moneyline"
+        }
+      ],
+      "top_signal": {
+        "name": "Form Gap >8pts -> Bet In-Form Team",
+        "win_rate": 71.2,
+        "roi_pct": 36.0,
+        "bets_yr": 437,
+        "confidence": "high",
+        "bet": "away",
+        "note": "Rolling 10-game avg point diff gap >8pts. Bet the better-form team.",
+        "realistic_edge": false,
+        "league_data_status": "no_mapping",
+        "bet_recommendation": "handicap"
+      },
+      "odds_22bet": {
+        "found": false,
+        "moneyline": {},
+        "spread": {},
+        "total": {},
+        "ht_total": {}
+      },
+      "card_color": "green"
     }
   ],
   "meta": {
-    "total_games": 59,
-    "total_signals": 141,
-    "bet22_events": 24,
+    "total_games": 60,
+    "total_signals": 137,
+    "bet22_events": 33,
     "season": "2026-27 Regular Season"
   }
 }
